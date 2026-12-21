@@ -2,7 +2,7 @@
 {
     "name": "Required Field Asterisk",
     "summary": "Show a red asterisk next to required field labels in form views",
-    "version": "19.0.1.0.0",
+    "version": "20.0.1.0.0",
     "license": "AGPL-3",
     "author": "openerp.hk",
     "website": "https://www.openerp.hk",
