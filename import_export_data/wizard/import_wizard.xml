@@ -1,0 +1,32 @@
+<odoo>
+    <data>
+        <record id="import_export_wizard_form" model="ir.ui.view">
+            <field name="name">import.export.wizard.form</field>
+            <field name="model">import.export.wizard</field>
+            <field name="arch" type="xml">
+                <form>
+                    <group>
+                        <group>
+                            <field name="template_id" required="1" options="{'no_create':1}" domain="[('model_name','=',model_name)]"/>
+                            <field name="model_name" invisible="1"/>
+                        </group>
+                        <group>
+                            <field name="import_file"/>
+                        </group>
+                        <group>
+                            <group>
+                                <field name="error" readonly="1" />
+                            </group>
+                        </group>
+                    </group>
+                    <footer>
+                        <button name="export_template" type="object" string="Export Template" class="btn-primary"/>
+                        <button name="import_data" type="object" string="Import" class="btn-primary"
+                                invisible="import_file == False"/>
+                        <button string="Cancel" class="btn-secondary" special="cancel"/>
+                    </footer>
+                </form>
+            </field>
+        </record>
+    </data>
+</odoo>
