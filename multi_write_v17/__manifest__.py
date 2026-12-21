@@ -2,11 +2,11 @@
 {
     "name": "List Batch Modify",
     "summary": "Batch-edit multiple selected list records in one form dialog",
-    "description": "Batch-edit selected list records in one form dialog. Technical name multi_write_v17. Targets Odoo 18.0.",
+    "description": "Batch-edit selected list records in one form dialog. Technical name multi_write_v17. Targets Odoo 19.0.",
     "author": "openerp.hk",
     "website": "https://www.openerp.hk",
     "category": "Extra Tools",
-    "version": "18.0.1.0.0",
+    "version": "19.0.1.0.0",
     "license": "LGPL-3",
     "depends": ["web"],
     "data": [],
