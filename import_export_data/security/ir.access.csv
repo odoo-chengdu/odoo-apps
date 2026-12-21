@@ -1,0 +1,4 @@
+id,name,model_id,group_id/id,operation,domain
+access_export_import_template,export.import.template,export.import.template,base.group_user,crud,
+access_export_import_template_line,export.import.template.line,export.import.template.line,base.group_user,crud,
+access_import_export_wizard,import.export.wizard,import.export.wizard,base.group_user,crud,
