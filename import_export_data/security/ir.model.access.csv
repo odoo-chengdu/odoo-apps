@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_export_import_template,export.import.template,model_export_import_template,base.group_user,1,1,1,1
+access_export_import_template_line,export.import.template.line,model_export_import_template_line,base.group_user,1,1,1,1
+access_import_export_wizard,import.export.wizard,model_import_export_wizard,base.group_user,1,1,1,1
