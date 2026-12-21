@@ -6,7 +6,7 @@
     "author": "openerp.hk",
     "website": "https://www.openerp.hk",
     "category": "Extra Tools",
-    "version": "18.0.1.0.0",
+    "version": "19.0.1.0.0",
     "license": "AGPL-3",
     "depends": ["web"],
     "external_dependencies": {
