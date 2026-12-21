@@ -2,7 +2,7 @@
 <templates xml:space="preserve">
     <t t-inherit="web.FormLabel" t-inherit-mode="extension">
         <xpath expr="//label" position="before">
-            <span t-if="isRequired" class="display-required">*</span>
+            <span t-if="this.isRequired" class="display-required">*</span>
             <span t-else="" class="display-required-space"/>
         </xpath>
     </t>
