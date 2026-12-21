@@ -11,14 +11,37 @@ h1{font-size:28px;font-weight:700;color:#2c2c2c;text-align:center}
 .shot{margin:18px 0;border:1px solid #e9ecef;border-radius:8px;overflow:hidden}
 .shot .cap{padding:10px 14px;border-bottom:1px solid #e9ecef;font-weight:600;background:#fafafa}
 .shot img{width:100%;display:block}
-ul{padding-left:1.2em}
+ul,ol{padding-left:1.2em}
+li{margin:4px 0}
 </style></head><body><div class="wrap">
-<h1>Import Export Templates</h1><p class="sub">Compatible with Odoo 18.0</p>
-<div class="card"><h2>Overview</h2><div class="body">Define Excel templates per model, download a blank template, and import rows from the list cog menu. Requires openpyxl on the server.</div></div>
-<div class="card"><h2>Features</h2><div class="body"><ul><li>Template master with field lines</li><li>Download blank Excel template</li><li>Import Excel rows through a wizard</li><li>List menu entry: Import from Template</li><li>Prepared for Odoo 18.0</li></ul></div></div>
-<div class="shot"><div class="cap">Import/Export Templates list</div><img src="img/screenshot-1.png" alt="Import/Export Templates list"/></div><div class="shot"><div class="cap">Template form with Download Template</div><img src="img/screenshot-2.png" alt="Template form with Download Template"/></div>
+<h1>Import Export Templates</h1><p class="sub">For Odoo 18.0</p>
+
+<div class="card"><h2>What it does</h2><div class="body">
+<p>This app lets you define an Excel template for a model, download a blank file with the columns you chose, and import rows back from the list. It is useful when people prepare data in Excel and want the same columns every time.</p>
+</div></div>
+<div class="card"><h2>How to use it</h2><div class="body">
+<ol>
+<li>Open <strong>Settings</strong> and go to <strong>Import/Export Templates</strong>.</li>
+<li>Create a template, choose the model, and add the fields that should appear as columns.</li>
+<li>Click <strong>Download Template</strong> to get a blank Excel file.</li>
+<li>Fill in the rows.</li>
+<li>Open the list of that model, open the cog menu, and choose <strong>Import from Template</strong>.</li>
+<li>Select the template, upload the file, and click <strong>Import</strong>. You can also download the blank template from this dialog with <strong>Export Template</strong>.</li>
+</ol>
+</div></div>
+<div class="card"><h2>Good to know</h2><div class="body"><ul>
+<li>The server needs the Python library <strong>openpyxl</strong>.</li>
+<li>A template is tied to one model. The import dialog only offers templates for the list you opened.</li>
+<li>Some field types cannot be added to a template, including one-to-many, many-to-many, binary, and HTML fields.</li>
+<li>For a many-to-one field, you can choose which related text field is used to match the Excel value.</li>
+<li>Tested on this Odoo version: create a template, download it, and import one row.</li>
+</ul></div></div>
+<div class="shot"><div class="cap">Import/Export Templates list</div><img src="img/screenshot-1.png" alt="Import/Export Templates list"/></div>
+<div class="shot"><div class="cap">Template form with Download Template</div><img src="img/screenshot-2.png" alt="Template form with Download Template"/></div>
+
 <div class="card"><h2>Support</h2><div class="body">
-<p>Author: <strong>openerp.hk</strong>.</p>
+<p>Author: <strong>openerp.hk</strong></p>
 <p>Website: <a href="https://www.openerp.hk">https://www.openerp.hk</a></p>
-<p>This module is free on Odoo Apps.</p>
-</div></div></div></body></html>
+<p>This app is free.</p>
+</div></div>
+</div></body></html>
