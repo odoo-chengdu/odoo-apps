@@ -11,14 +11,34 @@ h1{font-size:28px;font-weight:700;color:#2c2c2c;text-align:center}
 .shot{margin:18px 0;border:1px solid #e9ecef;border-radius:8px;overflow:hidden}
 .shot .cap{padding:10px 14px;border-bottom:1px solid #e9ecef;font-weight:600;background:#fafafa}
 .shot img{width:100%;display:block}
-ul{padding-left:1.2em}
+ul,ol{padding-left:1.2em}
+li{margin:4px 0}
 </style></head><body><div class="wrap">
-<h1>List Batch Modify</h1><p class="sub">Compatible with Odoo 18.0</p>
-<div class="card"><h2>Overview</h2><div class="body">Select several list records and edit them together in one form dialog. Saving applies the same changes to every selected record.</div></div>
-<div class="card"><h2>Features</h2><div class="body"><ul><li>Adds Batch Modify to the list Actions menu</li><li>Opens a form dialog for the first selected record</li><li>Applies the same write to all selected records</li><li>Module technical name multi_write_v17</li><li>Prepared for Odoo 18.0</li></ul></div></div>
-<div class="shot"><div class="cap">Batch Modify in the Actions menu</div><img src="img/screenshot-1.png" alt="Batch Modify in the Actions menu"/></div><div class="shot"><div class="cap">Batch modify form dialog</div><img src="img/screenshot-2.png" alt="Batch modify form dialog"/></div>
+<h1>List Batch Modify</h1><p class="sub">For Odoo 18.0</p>
+
+<div class="card"><h2>What it does</h2><div class="body">
+<p>When several records need the same change, editing them one by one is slow. This app adds <strong>Batch Modify</strong> to the list Actions menu. You select the records, open one form, change the fields, and save. The fields you changed are written to every selected record. Records you did not select are left as they are.</p>
+</div></div>
+<div class="card"><h2>How to use it</h2><div class="body">
+<ol>
+<li>Open a list and select the records you want to change.</li>
+<li>Open <strong>Actions</strong> and choose <strong>Batch Modify</strong>.</li>
+<li>In the form dialog, change the fields that should be the same on all selected records.</li>
+<li>Click <strong>Save</strong>. The changed fields are applied to every selected record.</li>
+</ol>
+</div></div>
+<div class="card"><h2>Good to know</h2><div class="body"><ul>
+<li>Batch Modify appears only when the list allows editing.</li>
+<li>The dialog opens the first selected record. Save applies the fields you changed to the other selected records as well.</li>
+<li>Use it for shared values, such as the same street, status, or salesperson. Check the selection before you save.</li>
+<li>Tested on this Odoo version: two selected contacts received the same new street, and an unselected contact stayed unchanged.</li>
+</ul></div></div>
+<div class="shot"><div class="cap">Batch Modify in the Actions menu</div><img src="img/screenshot-1.png" alt="Batch Modify in the Actions menu"/></div>
+<div class="shot"><div class="cap">Edit the selected records in one form dialog</div><img src="img/screenshot-2.png" alt="Batch modify form dialog"/></div>
+
 <div class="card"><h2>Support</h2><div class="body">
-<p>Author: <strong>openerp.hk</strong>.</p>
+<p>Author: <strong>openerp.hk</strong></p>
 <p>Website: <a href="https://www.openerp.hk">https://www.openerp.hk</a></p>
-<p>This module is free on Odoo Apps.</p>
-</div></div></div></body></html>
+<p>This app is free.</p>
+</div></div>
+</div></body></html>
