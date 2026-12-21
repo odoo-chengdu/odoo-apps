@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="import_export_data.TemplateImportRecords">
+        <DropdownItem class="'o_import_menu'" onSelected.bind="templateImportRecords">
+            <i class="fa fa-fw fa-download me-1"/>Import from Template
+        </DropdownItem>
+    </t>
+</templates>
