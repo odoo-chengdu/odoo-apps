@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_batch_approval_wizard_form" model="ir.ui.view">
+        <field name="name">web.approval.batch.wizard.form</field>
+        <field name="model">web.approval.batch.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Batch Approval">
+                <sheet>
+                    <div class="alert alert-info" role="alert">
+                        <field name="need_count"/> record(s) need your approval
+                        (<field name="skip_count"/> will be skipped).
+                    </div>
+                    <group string="Needs Your Approval">
+                        <field name="need_approval_ids" nolabel="1" readonly="1"
+                               widget="text"/>
+                    </group>
+                    <group>
+                        <field name="action" required="1"/>
+                        <field name="proposal" placeholder="Approval comment..."/>
+                    </group>
+                </sheet>
+                <footer>
+                    <button name="btn_batch_approval" type="object"
+                            string="Confirm" class="btn-primary"/>
+                    <button string="Cancel" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <!-- 全局动作：_approval_patch_views 动态注入到各模型列表 -->
+    <record id="action_batch_approval_wizard" model="ir.actions.act_window">
+        <field name="name">Batch Approval</field>
+        <field name="res_model">web.approval.batch.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+</odoo>

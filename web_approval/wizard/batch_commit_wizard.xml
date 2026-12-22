@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_batch_commit_wizard_form" model="ir.ui.view">
+        <field name="name">web.approval.commit.batch.wizard.form</field>
+        <field name="model">web.approval.commit.batch.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Batch Submit Approval">
+                <sheet>
+                    <div class="alert alert-info" role="alert">
+                        <field name="model_name" readonly="1"/>:
+                        <field name="need_count"/> record(s) will be submitted
+                        (<field name="skip_count"/> will be skipped).
+                    </div>
+
+                        <field name="line_ids" nolabel="1" readonly="1">
+                            <list>
+                                <field name="name"/>
+                                <field name="state" widget="badge"/>
+                                <field name="reason"/>
+                            </list>
+                        </field>
+
+                </sheet>
+                <footer>
+                    <button name="btn_batch_commit" type="object"
+                            string="Submit" class="btn-primary"/>
+                    <button string="Cancel" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <!-- 全局动作：_approval_patch_views 动态注入到各模型列表 -->
+    <record id="action_batch_commit_wizard" model="ir.actions.act_window">
+        <field name="name">Batch Submit Approval</field>
+        <field name="res_model">web.approval.commit.batch.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+</odoo>
