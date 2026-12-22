@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Top menu item -->
+    <menuitem name="Approval"
+              id="approval_flow_root"
+              web_icon="web_approval,static/description/icon.png"
+              sequence="40">
+
+        <menuitem id="menu_web_approval_monitor"
+                  name="Approval Monitor"
+                  action="action_web_approval_monitor"
+                  sequence="5"
+                  groups="web_approval.group_approval_monitor"/>
+
+        <menuitem id="menu_my_approval" name="My Approvals" sequence="10">
+            <menuitem id="menu_web_approval_wait" name="Pending Approval" action="action_web_approval_wait" sequence="20"/>
+            <menuitem id="menu_web_approval_commit" name="My Submitted Approvals" action="action_web_approval_commit" sequence="30"/>
+            <menuitem id="menu_web_approval_approvaled" name="Approved" action="action_web_approval_approvaled" sequence="40"/>
+            <menuitem id="menu_web_approval_proxy" name="Approval Proxy" action="action_web_approval_proxy" sequence="50"/>
+        </menuitem>
+
+<!--        <menuitem id="menu_approval_record_root" name="审批实例" sequence="15" groups="web_approval.group_approval_manager">-->
+<!--            <menuitem id="menu_web_approval_record" name="审批实例" action="action_web_approval_record" sequence="20"/>-->
+<!--            <menuitem id="menu_web_approval_record_line" name="审批实例明细" action="action_web_approval_record_line" sequence="30"/>-->
+<!--        </menuitem>-->
+
+        <menuitem id="menu_config_root" name="Configuration" sequence="20" groups="web_approval.group_approval_manager">
+            <menuitem id="menu_action_web_approval_flow" name="Process Configuration" action="action_web_approval_flow" sequence="10"/>
+            <menuitem id="menu_action_web_approval_model" name="Approval Model" action="action_web_approval_model" sequence="20"/>
+            <menuitem id="menu_web_approval_instance" name="Approval Instances" action="action_web_approval_instance" sequence="30"/>
+        </menuitem>
+    </menuitem>
+</odoo>
