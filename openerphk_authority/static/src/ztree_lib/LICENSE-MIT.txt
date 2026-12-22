@@ -1,4 +1,0 @@
-zTree (jQuery zTree) v3.5.x
-License: MIT
-Homepage: https://treejs.cn/
-Bundled under static/src/ztree_lib/.
