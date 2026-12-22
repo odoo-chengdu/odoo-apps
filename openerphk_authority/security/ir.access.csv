@@ -1,0 +1,10 @@
+id,name,model_id,group_id/id,operation,domain
+access_openerphk_authority,openerphk.authority,openerphk.authority,base.group_user,crud,
+access_sub_menu_authority,sub.menu.authority,sub.menu.authority,base.group_user,crud,
+access_model_menu_authority,model.menu.authority,model.menu.authority,base.group_user,crud,
+access_model_field_authority,model.field.authority,model.field.authority,base.group_user,crud,
+access_model_record_authority,model.record.authority,model.record.authority,base.group_user,crud,
+access_app_menu,app.menu,app.menu,base.group_user,crud,
+access_app_menu_authority,app.menu.authority,app.menu.authority,base.group_user,crud,
+access_openerphk_model_button_cache,openerphk.model.button.cache,openerphk.model.button.cache,base.group_user,crud,
+access_import_authority_wizard,import.authority.wizard,import.authority.wizard,base.group_user,crud,
