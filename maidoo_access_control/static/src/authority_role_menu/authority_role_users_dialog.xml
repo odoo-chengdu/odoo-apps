@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="maidoo_access_control.AuthorityRoleUsersDialog">
+        <Dialog size="'lg'" title="'Manage Users - ' + props.roleName" modalRef="modalRef">
+            <div class="o_openerphk_users_dialog">
+                <div class="d-flex align-items-center gap-2 mb-2">
+                    <input type="search"
+                           class="form-control form-control-sm"
+                           placeholder="Search name or login, press Enter"
+                           t-att-value="state.search"
+                           t-on-input="onSearchInput"
+                           t-on-keydown="onSearchKeydown"/>
+                    <button type="button" class="btn btn-secondary btn-sm" t-on-click="loadUsers">Search</button>
+                </div>
+                <div class="o_openerphk_users_list border rounded p-2">
+                    <div t-if="state.loading" class="text-muted py-2">Loading...</div>
+                    <div t-elif="!state.users.length" class="text-muted py-2">No users available</div>
+                    <t t-foreach="state.users" t-as="u" t-key="u.id">
+                        <label class="d-flex align-items-center justify-content-between py-1 px-1 rounded o_openerphk_user_row"
+                               t-on-click="(ev) => this.toggleUser(u.id, ev)">
+                            <span class="d-flex align-items-center gap-2 min-w-0">
+                                <input type="checkbox"
+                                       class="form-check-input m-0"
+                                       t-att-checked="isChecked(u.id)"
+                                       t-on-click="(ev) => this.toggleUser(u.id, ev)"/>
+                                <span class="text-truncate" t-esc="u.name"/>
+                            </span>
+                            <small class="text-muted ms-2" t-esc="u.login or ''"/>
+                        </label>
+                    </t>
+                </div>
+            </div>
+            <t t-set-slot="footer">
+                <button type="button"
+                        class="btn btn-primary"
+                        t-att-disabled="state.saving"
+                        t-on-click="onSave">Save</button>
+                <button type="button"
+                        class="btn btn-secondary"
+                        t-att-disabled="state.saving"
+                        t-on-click="() => this.props.close()">Cancel</button>
+            </t>
+        </Dialog>
+    </t>
+
+</templates>
