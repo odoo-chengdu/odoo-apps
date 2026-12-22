@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="web_approval.ApprovalStatusLogs" owl="1">
+        <div class="o_ApprovalStatusLogs">
+            <ApprovalStatusLog t-foreach="props.logs" t-as="log" t-key="log.id" log="log"/>
+        </div>
+    </t>
+
+    <t t-name="web_approval.ApprovalStatusLog" owl="1">
+        <div class="o_ApprovalStatusLog">
+            <t t-set="log" t-value="props.log"/>
+            <div class="flex-row d-flex" t-attf-class="{{log.action}}">
+                <div class="align-items-center d-flex flex-column symbol flex-grow-0 flex-shrink-0">
+                    <div class="circle outer align-items-center justify-content-center d-flex flex-column">
+                        <div class="circle middle align-items-center justify-content-center d-flex flex-column">
+                            <div class="circle inside"/>
+                        </div>
+
+                    </div>
+                    <div class="cylinder flex-grow-1"/>
+                </div>
+                <div class="log flex-grow-1 flex-shrink-1">
+                    <div class="fw-bolder mb-0" t-esc="log.node_name"/>
+                    <div class="mb-4 p-3 bg-200">
+                        <div class="d-flex flex-row justify-content-between">
+                            <div t-esc="log.employee"/>
+                            <div t-esc="formatDate(log.action_date)"/>
+                            <div class="action" t-esc="log.action_label"/>
+                        </div>
+                        <t t-if="log.proposal_text.length > 0">
+                            <!--摘要-->
+                            <div class="mb-1 mt-1" t-if="state.showSummary" t-esc="log.proposal_text"/>
+                            <!--详情-->
+                            <div class="mb-1 mt-1" t-if="!state.showSummary" t-out="markupProposal(log.proposal)"/>
+
+                            <div class="d-flex justify-content-end">
+                                <a href="#" t-on-click.prevent="()=>this.state.showSummary = !this.state.showSummary"
+                                   class="fa"
+                                   t-att-class="{
+                                    'fa-angle-double-down': state.showSummary,
+                                    'fa-angle-double-up': !state.showSummary}">
+                                    <t t-if="state.showSummary">
+                                        Show All
+                                    </t>
+                                    <t t-if="!state.showSummary">
+                                        Show Summary
+                                    </t>
+                                </a>
+                            </div>
+                        </t>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </t>
+</templates>
