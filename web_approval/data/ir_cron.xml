@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="cron_approval_service_node" model="ir.cron">
+            <field name="name">Approval: Auto-approve Service Nodes</field>
+            <field name="model_id" ref="model_web_approval_step"/>
+            <field name="state">code</field>
+            <field name="code">model._cron_approval_service_node()</field>
+            <field name="active" eval="True"/>
+            <field name="user_id" ref="base.user_root"/>
+            <field name="interval_number">1</field>
+            <field name="interval_type">minutes</field>
+<!--            <field name="numbercall">-1</field>-->
+            <field name="priority">5</field>
+        </record>
+
+        <record id="cron_auto_generate_approval_instance" model="ir.cron">
+            <field name="name">Approval: Auto-generate Approval Records</field>
+            <field name="model_id" ref="model_web_approval_instance"/>
+            <field name="state">code</field>
+            <field name="code">model._cron_auto_generate_approval_instance()</field>
+            <field name="active" eval="True"/>
+            <field name="user_id" ref="base.user_root"/>
+            <field name="interval_number">1</field>
+            <field name="interval_type">minutes</field>
+<!--            <field name="numbercall">-1</field>-->
+            <field name="priority">6</field>
+        </record>
+
+        <record id="cron_compute_approval_proxy_state" model="ir.cron">
+            <field name="name">Approval: Calculate Approval Proxy Status</field>
+            <field name="model_id" ref="model_web_approval_proxy"/>
+            <field name="state">code</field>
+            <field name="code">model._cron_compute_approval_proxy_state()</field>
+            <field name="active" eval="True"/>
+            <field name="user_id" ref="base.user_root"/>
+            <field name="interval_number">1</field>
+            <field name="interval_type">minutes</field>
+<!--            <field name="numbercall">-1</field>-->
+        </record>
+    </data>
+</odoo>
