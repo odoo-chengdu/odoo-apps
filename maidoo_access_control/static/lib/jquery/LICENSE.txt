@@ -1,0 +1,5 @@
+jQuery JavaScript Library v3.6.3
+Copyright OpenJS Foundation and other contributors
+License: MIT
+https://jquery.org/license/
+Copied from Odoo 19 web/static/lib/jquery for the Odoo 20 backend, which no longer ships jQuery.
