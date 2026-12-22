@@ -1,0 +1,38 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_web_approval_model_user,web.approval.model user,model_web_approval_model,base.group_user,1,0,0,0
+access_web_approval_model_manager,web.approval.model manager,model_web_approval_model,group_approval_manager,1,1,1,1
+
+access_web_approval_flow_user,web.approval.flow user,model_web_approval_flow,base.group_user,1,0,0,0
+access_web_approval_flow_manager,web.approval.flow manager,model_web_approval_flow,group_approval_manager,1,1,1,1
+
+access_web_approval_node_user,web.approval.node user,model_web_approval_node,base.group_user,1,0,0,0
+access_web_approval_node_manager,web.approval.node manager,model_web_approval_node,group_approval_manager,1,1,1,1
+
+access_web_approval_link_user,web.approval.link user,model_web_approval_link,base.group_user,1,0,0,0
+access_web_approval_link_manager,web.approval.link manager,model_web_approval_link,group_approval_manager,1,1,1,1
+
+access_web_approval_instance_user,web.approval.instance user,model_web_approval_instance,base.group_user,1,1,1,1
+access_web_approval_step_user,web.approval.step user,model_web_approval_step,base.group_user,1,1,1,1
+access_web_approval_log_user,web.approval.log user,model_web_approval_log,base.group_user,1,1,1,1
+
+access_web_approval_commit_wizard_user,web.approval.commit.wizard user,model_web_approval_commit_wizard,base.group_user,1,1,1,1
+access_web_approval_commit_wizard_line_user,web.approval.commit.wizard.line user,model_web_approval_commit_wizard_line,base.group_user,1,1,1,1
+
+access_web_approval_proxy_user,web.approval.proxy user,model_web_approval_proxy,base.group_user,1,1,1,1
+access_web_approval_proxy_record_user,web.approval.proxy.record user,model_web_approval_proxy_record,base.group_user,1,1,1,1
+
+access_web_approval_monitor,web.approval.monitor monitor,model_web_approval_monitor,group_approval_monitor,1,0,0,0
+access_web_approval_monitor_manager,web.approval.monitor monitor manager,model_web_approval_monitor,group_approval_manager,1,0,0,0
+
+access_web_approval_wait_user,web.approval.wait user,model_web_approval_wait,base.group_user,1,0,0,0
+access_web_approval_commit_user,web.approval.commit user,model_web_approval_commit,base.group_user,1,0,0,0
+access_web_approval_approvaled_user,web.approval.approvaled user,model_web_approval_approvaled,base.group_user,1,0,0,0
+
+access_web_approval_approval_wizard_user,web.approval.approval.wizard user,model_web_approval_approval_wizard,base.group_user,1,1,1,1
+
+access_web_approval_batch_wizard_user,web.approval.batch.wizard user,model_web_approval_batch_wizard,base.group_user,1,1,1,1
+
+access_web_approval_commit_batch_wizard_user,web.approval.commit.batch.wizard user,model_web_approval_commit_batch_wizard,base.group_user,1,1,1,1
+access_web_approval_commit_batch_wizard_line_user,web.approval.commit.batch.wizard.line user,model_web_approval_commit_batch_wizard_line,base.group_user,1,1,1,1
+
+access_hr_employee_approval_user,hr.employee approval user,hr.model_hr_employee,base.group_user,1,0,0,0
