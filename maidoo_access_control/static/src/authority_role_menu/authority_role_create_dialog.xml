@@ -1,0 +1,25 @@
+<templates xml:space="preserve">
+
+    <t t-name="maidoo_access_control.AuthorityRoleCreateDialog">
+        <Dialog size="'md'" title="'New Role'">
+            <div class="mb-3">
+                <label class="form-label" for="o_openerphk_role_create_name">Role Name</label>
+                <input id="o_openerphk_role_create_name" type="text" class="form-control" autocomplete="off" t-att-value="this.state.name" t-on-input="this.onNameInput" placeholder="Required"/>
+            </div>
+            <div class="mb-0">
+                <label class="form-label" for="o_openerphk_role_create_parent">Parent Role</label>
+                <select id="o_openerphk_role_create_parent" class="form-select" t-att-value="this.state.parentId ? ('' + this.state.parentId) : ''" t-on-change="this.onParentChange">
+                    <option value="">— None (top level) —</option>
+                    <t t-foreach="this.props.parentOptions" t-as="opt" t-key="opt.id">
+                        <option t-att-value="opt.id" t-esc="opt.label"/>
+                    </t>
+                </select>
+            </div>
+            <t t-set-slot="footer">
+                <button type="button" class="btn btn-primary" t-att-disabled="this.state.saving" t-on-click="this.onSave">Save</button>
+                <button type="button" class="btn btn-secondary" t-att-disabled="this.state.saving" t-on-click="() =&gt; this.props.close()">Cancel</button>
+            </t>
+        </Dialog>
+    </t>
+
+</templates>
