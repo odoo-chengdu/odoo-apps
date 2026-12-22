@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="web_approval.FlowControlPanel" owl="1">
+        <div class="o_control_panel px-3 py-2">
+            <div class="d-flex align-items-center gap-3">
+                <strong class="fs-5">Approval Flow Diagram</strong>
+                <span t-if="!this.props.flow_id" class="text-warning small">
+                    Save the flow first (choose the approval model, enter a name and click Save), then open the flow diagram to set up nodes.
+                </span>
+                <span t-elif="this.props.state === 'draft'" class="text-success small">
+                    Edit mode: click a node to set approvers, approval type and conditions, and click a link to set the transition condition; then click "Save Node" or "Save Link" on the right. Hover a node to add or delete nodes, and drag from a connection point to draw links. When finished, click "Save Diagram"; to make the flow effective, click "Save and Activate".
+                </span>
+                <span t-else="" class="text-muted small">
+                    View mode. Click a node or link to see its settings. To change approvers, conditions or transitions, click "Start Editing"; when finished, click "Save and Activate" so the flow can be used for approvals again.
+                </span>
+            </div>
+            <div class="d-flex align-items-center gap-2">
+                <button class="btn btn-warning" type="button" t-on-click="this._onStartEdit" t-if="this.props.flow_id and this.props.state !== 'draft'">
+                    Start Editing
+                </button>
+                <button class="btn btn-primary" type="button" t-on-click="this._onSave" t-if="this.state.showSave">
+                    Save Diagram
+                </button>
+                <button class="btn btn-success" type="button" t-on-click="this._onPublish" t-if="this.props.flow_id and this.props.state === 'draft'">
+                    Save and Activate
+                </button>
+                <button class="btn btn-secondary" type="button" t-on-click="this._onClose" title="Close diagram">
+                    <i class="fa fa-close"/> Close
+                </button>
+            </div>
+        </div>
+    </t>
+</templates>

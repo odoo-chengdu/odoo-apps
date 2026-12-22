@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates xml:space="preserve">
+
+    <t t-name="web_approval.Flow" owl="1">
+        <div class="o_flow_main">
+            <FlowControlPanel flow_id="this.props.record.id" state="this.props.record.state"/>
+            <div class="o_flow_container">
+                <FlowDiagram flow_id="this.props.record.id" state="this.props.record.state"/>
+                <FlowDiagramInfo model_name="this.props.record.model_name" state="this.props.record.state"/>
+            </div>
+        </div>
+    </t>
+
+</templates>

@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+    <t t-name="web_approval.FlowDiagramInfo" owl="1">
+        <div class="o_diagram_node_link_detail">
+            <!--未选择节点或连接-->
+            <div t-if="!this.state.ttype" class="align-items-center justify-content-center o_empty">
+                Click a node or link in the diagram to view or set approval information
+            </div>
+
+            <NodeInfo t-if="this.state.ttype==='node'" node_id="this.state.id" model_name="this.props.model_name" state="this.props.state" datas="this.state.datas" formViewId="this.state.node_form_view_id"/>
+            <LinkInfo t-if="this.state.ttype==='edge'" link_id="this.state.id" model_name="this.props.model_name" state="this.props.state" datas="this.state.datas" formViewId="this.state.link_form_view_id"/>
+        </div>
+    </t>
+
+    <t t-name="web_approval.NodeInfo" owl="1">
+        <div class="d-flex flex-column h-100 o_node_info_panel">
+            <div class="o_title p-2">Node Settings</div>
+            <div class="o_detail d-flex flex-column p-2">
+                <div>
+                    <Record resModel="'web.approval.node'"
+                            resId="this.props.datas.id"
+                            fields="this.fields"
+                            activeFields="this.activeFields"
+                            values="this.props.datas"
+                            hooks="this.hooks"
+                            mode="this.mode"
+                            t-slot-scope="scope">
+                            <t t-foreach="Object.keys(this.archInfo.fieldNodes)" t-as="fieldId" t-key="fieldId">
+                                <t t-set="fieldInfo" t-value="this.archInfo.fieldNodes[fieldId]"/>
+                                <t t-set="fieldName" t-value="fieldInfo.name"/>
+                                <!--公用部分-->
+                                <t t-if="['name', 'ttype_copy', 'in_action', 'out_action', 'in_condition'].includes(fieldInfo.name)">
+                                    <div class="o_fields">
+                                        <div t-out="fieldInfo.string"/>
+                                        <Field name="fieldInfo.name" record="scope.record" fieldInfo="fieldInfo" type="fieldInfo.widget" />
+                                    </div>
+                                </t>
+                                <t t-elif="fieldName === 'in_count'"><!--前置节点审批通过数-->
+                                    <div class="o_fields" t-if="this.evalDomainFromRecord(scope.record, [['in_condition', '=', 'some']])">
+                                        <div t-out="fieldInfo.string"/>
+                                        <Field name="fieldInfo.name" record="scope.record" fieldInfo="fieldInfo" type="fieldInfo.widget" />
+                                    </div>
+                                </t>
+
+                                <!--服务节点-->
+                                <t t-elif="fieldName === 'service_out_action'">
+                                    <div class="o_fields" t-if="this.evalDomainFromRecord(scope.record, [['ttype_copy','=','service']])">
+                                        <div t-out="fieldInfo.string"/>
+                                        <Field name="fieldInfo.name" record="scope.record" fieldInfo="fieldInfo" type="fieldInfo.widget" />
+                                    </div>
+                                </t>
+                                <!--用户节点-->
+                                <t t-if="['approval_type', 'allow_custom_employee', 'allow_turn_to', 'allow_increase', 'mail_notify_on_enter', 'out_condition'].includes(fieldName)">
+                                    <div class="o_fields" t-if="this.evalDomainFromRecord(scope.record, [['ttype_copy','=','step']])">
+                                        <div t-out="fieldInfo.string"/>
+                                        <Field name="fieldInfo.name" record="scope.record" fieldInfo="fieldInfo" type="fieldInfo.widget" />
+                                    </div>
+                                </t>
+                                <t t-elif="fieldName === 'job_id'"><!--审批岗位-->
+                                    <div class="o_fields" t-if="this.evalDomainFromRecord(scope.record, [['ttype_copy','=','step'], ['approval_type', '=', 'jobs']])">
+                                        <div t-out="fieldInfo.string"/>
+                                        <Field name="fieldInfo.name" record="scope.record" fieldInfo="fieldInfo" type="fieldInfo.widget" />
+                                    </div>
+                                </t>
+                                <t t-elif="fieldName === 'employee_ids'"><!--审批人员-->
+                                    <div class="o_fields" t-if="this.evalDomainFromRecord(scope.record, [['ttype_copy','=','step'], ['approval_type', '=', 'employees']])">
+                                        <div t-out="fieldInfo.string"/>
+                                        <Field name="fieldInfo.name" record="scope.record" fieldInfo="fieldInfo" type="fieldInfo.widget" />
+                                    </div>
+                                </t>
+                                <t t-elif="fieldName === 'field_ids'"><!--指定字段（可多选）-->
+                                    <div class="o_fields" t-if="this.evalDomainFromRecord(scope.record, [['ttype_copy','=','step'], ['approval_type', '=', 'field']])">
+                                        <div t-out="fieldInfo.string"/>
+                                        <Field name="fieldInfo.name" record="scope.record" fieldInfo="fieldInfo" type="fieldInfo.widget" />
+                                    </div>
+                                </t>
+                                <t t-elif="fieldName === 'out_count'"><!--审批通过数-->
+                                    <div class="o_fields" t-if="this.evalDomainFromRecord(scope.record, [['ttype_copy','=','step'], ['out_condition', '=', 'some']])">
+                                        <div t-out="fieldInfo.string"/>
+                                        <Field name="fieldInfo.name" record="scope.record" fieldInfo="fieldInfo" type="fieldInfo.widget" />
+                                    </div>
+                                </t>
+                                <t t-elif="fieldName === 'form_view_id'"><!--审批Form视图-->
+                                    <div class="o_fields" t-if="this.evalDomainFromRecord(scope.record, [['ttype_copy','=','step']])">
+                                        <div t-out="fieldInfo.string"/>
+                                        <Field name="fieldInfo.name" record="scope.record" fieldInfo="fieldInfo" type="fieldInfo.widget" />
+                                    </div>
+                                </t>
+                            </t>
+                    </Record>
+                </div>
+            </div>
+            <NodeInfoSave model_name="this.props.model_name" state="this.props.state" node_id="this.state.node_id" datas="this.props.datas"/>
+        </div>
+    </t>
+
+    <t t-name="web_approval.NodeInfoSave" owl="1">
+        <div class="o_node_info_save p-2 border-top" t-if="this.props.state === 'draft'">
+            <button class="btn btn-primary w-100" type="button" t-att-disabled="!this.state.isDirty" t-on-click="this._onSave">Save Node</button>
+        </div>
+        <div class="o_node_info_save p-2 border-top text-muted small" t-else="">
+            View mode. To change node settings, click "Start Editing" above, click "Save Node" after editing, then click "Save and Activate".
+        </div>
+    </t>
+
+    <t t-name="web_approval.LinkInfo" owl="1">
+        <div class="d-flex flex-column h-100 o_link_info_panel">
+            <div class="o_title p-2">Transition Settings</div>
+            <div class="o_detail d-flex flex-column p-2">
+                <div>
+                    <Record resModel="'web.approval.link'"
+                            resId="this.props.datas.id"
+                            fields="this.fields"
+                            activeFields="this.activeFields"
+                            values="this.props.datas"
+                            hooks="this.hooks"
+                            mode="this.mode"
+                            t-slot-scope="scope">
+                            <t t-foreach="Object.keys(this.archInfo.fieldNodes)" t-as="fieldId" t-key="fieldId">
+                                <t t-set="fieldInfo" t-value="this.archInfo.fieldNodes[fieldId]"/>
+                                <t t-set="fieldName" t-value="fieldInfo.name"/>
+                                <div class="o_fields" t-if="fieldInfo.name !== 'id'">
+                                    <div t-out="fieldInfo.string"/>
+                                    <Field name="fieldInfo.name" record="scope.record" fieldInfo="fieldInfo" type="fieldInfo.widget" />
+                                </div>
+                            </t>
+                    </Record>
+                </div>
+            </div>
+            <LinkInfoSave model_name="this.props.model_name" state="this.props.state" link_id="this.state.link_id" datas="this.props.datas"/>
+        </div>
+    </t>
+
+    <t t-name="web_approval.LinkInfoSave" owl="1">
+        <div class="o_node_info_save p-2 border-top" t-if="this.props.state === 'draft'">
+            <button class="btn btn-primary w-100" type="button" t-att-disabled="!this.state.isDirty" t-on-click="this._onSave">Save Link</button>
+        </div>
+        <div class="o_node_info_save p-2 border-top text-muted small" t-else="">
+            View mode. To change the transition condition, click "Start Editing" above, click "Save Link" after editing, then click "Save and Activate".
+        </div>
+    </t>
+</templates>
