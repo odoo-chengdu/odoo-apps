@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="view_web_approval_approval_wizard_form" model="ir.ui.view">
+            <field name="name">web.approval.approval.wizard.form</field>
+            <field name="model">web.approval.approval.wizard</field>
+            <field name="arch" type="xml">
+                <form>
+                    <group>
+                        <group>
+                            <field name="node_id" readonly="1" options="{'on_open': 1}"/>
+                            <!--允许转签-->
+                            <field name="action" widget="radio" options="{'horizontal': true}"
+                                   invisible="not allow_turn_to"
+                                   required="allow_turn_to"/>
+                            <!--不允许转签-->
+                            <field name="action_copy" widget="radio" options="{'horizontal': true}"
+                                   invisible="allow_turn_to"
+                                   required="not allow_turn_to"/>
+
+                            <field name="turn_employee_id"
+                                   invisible="not allow_turn_to or action != 'turn_to'"
+                                   required="allow_turn_to and action == 'turn_to'"
+                                   options="{'no_open': 1, 'no_create': 1}"/>
+
+                            <field name="increase_employee_ids" widget="many2many_tags"
+                                   invisible="not allow_increase or action != 'accept' or not show_increase"
+                                   required="allow_increase and action == 'accept' and show_increase"
+                                   options="{'no_open': 1, 'no_create': 1}"/>
+
+                            <field name="step_id" invisible="1"/>
+                            <field name="allow_turn_to" invisible="1"/>
+                            <field name="allow_increase" invisible="1"/>
+                        </group>
+                        <group>
+
+<!--                            <field name="show_increase" invisible="action != 'accept' or not allow_increase"/>-->
+                        </group>
+                    </group>
+                    <group string="Approval Comments">
+                        <field name="proposal" nolabel="1" colspan="2"/>
+                    </group>
+                    <footer>
+                        <button string="Confirm" name="btn_approval" type="object" default_focus="1" class="btn-primary"/>
+                        <button string="Close" class="btn-secondary" special="cancel"/>
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+
+    </data>
+</odoo>
