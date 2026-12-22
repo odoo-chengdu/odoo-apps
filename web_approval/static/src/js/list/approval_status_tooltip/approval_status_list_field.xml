@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates>
+    <t t-name="web_approval.ApprovalStatusListField">
+        <div class="o_approval_status_cell" style="cursor:default;"
+             t-on-mouseenter="this.show" t-on-mouseleave="this.startHide">
+            <span t-att-class="statusInfo.className" t-out="statusInfo.label"/>
+        </div>
+
+        <t t-if="this.state.showTooltip and stepsDetail.length">
+            <div t-on-mouseenter="this.cancelHide" t-on-mouseleave="this.startHide"
+                 t-attf-style="position:fixed; left:{{this.state.x}}px; top:{{this.state.y}}px;
+                     z-index:9999; background:#fff; border:1px solid #dee2e6;
+                     padding:6px 0; border-radius:6px; box-shadow:0 3px 12px rgba(0,0,0,0.15);
+                     max-width:260px; min-width:200px; max-height:280px; overflow-y:auto;">
+                <div style="padding:6px 14px; font-weight:600; color:#495057; border-bottom:1px solid #eee; font-size:13px;">
+                    Approval Progress
+                </div>
+                <t t-foreach="stepsDetail" t-as="step" t-key="step_index">
+                    <div t-attf-style="padding:6px 14px 4px; font-size:12px;
+                             color:{{stepColor(step.state)}}">
+                        <span t-attf-style="display:inline-block; width:8px; height:8px; border-radius:50%;
+                                     margin-right:6px; vertical-align:middle;
+                                     background:{{stepColor(step.state)}}"/>
+                        <t t-out="step.name"/>
+                    </div>
+                    <div style="padding:0 14px 4px 28px; font-size:11px;">
+                        <t t-foreach="step.approvers" t-as="ap" t-key="ap_index">
+                            <div t-attf-style="color:{{step.state === 'pass' ? '#28a745' : (ap.done ? '#28a745' : '#6c757d')}}">
+                                <span t-attf-style="display:inline-block; width:8px; height:8px; border-radius:50%;
+                                         margin-right:6px; vertical-align:middle;
+                                         {{step.state === 'pass' ? 'background:#28a745;' : (ap.done ? 'background:#28a745;' : 'border:1.5px solid #adb5bd;')}}"/>
+                                <t t-out="ap.name"/>
+                            </div>
+                        </t>
+                    </div>
+                </t>
+            </div>
+        </t>
+    </t>
+</templates>
