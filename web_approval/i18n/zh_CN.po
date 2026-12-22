@@ -1,0 +1,2185 @@
+# Translation of Odoo Server.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Web Approval\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: web_approval
+#: model:ir.module.module,description:base.module_web_approval
+msgid ""
+"# Web Approval\n"
+"\n"
+"Configurable visual approval workflows for Odoo 20.0.\n"
+"\n"
+"- Technical name: web_approval\n"
+"- License: AGPL-3\n"
+"- Author: jqz@maidoo.plus\n"
+"- Price: 599 USD\n"
+"- Depends: hr, web, mail\n"
+"\n"
+"AntV X6 is MIT-licensed. See static/lib/antv-x6/LICENSE.\n"
+""
+msgstr ""
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/models/base.py:0
+msgid "%(flow)s: waiting for %(employees)s to approve"
+msgstr "%(flow)s：等待 %(employees)s 审批"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/models/approval_instance.py:0
+msgid "%s cancelled approval"
+msgstr "%s 取消了审批"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/models/approval_instance.py:0
+msgid "%s rejected"
+msgstr "%s 已驳回"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/form/approval_method/approval_method_field.xml:0
+msgid "(Do not execute)"
+msgstr "（不执行）"
+
+#. module: web_approval
+#: model_terms:ir.ui.view,arch_db:web_approval.view_web_approval_flow_form
+msgid "<span class=\"o_stat_text\">Flow Diagram</span>"
+msgstr "<span class=\"o_stat_text\">流程图</span>"
+
+#. module: web_approval
+#: model:ir.model.fields.selection,name:web_approval.selection__res_partner__x_approval_state__abort
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_instance__state__abort
+msgid "Aborted"
+msgstr "中止"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_approval_wizard__action
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_approval_wizard__action_copy
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_batch_wizard__action
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_log__action
+msgid "Action"
+msgstr "动作"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/flow_form_view.js:0
+msgid "Activation failed: %s"
+msgstr "启用失败：%s"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__active
+msgid "Active"
+msgstr "有效"
+
+#. module: web_approval
+#: model:res.groups,name:web_approval.group_approval_manager
+msgid "Administrator"
+msgstr "管理员"
+
+#. module: web_approval
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_node__in_condition__all
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_node__out_condition__all
+msgid "All"
+msgstr "全部"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_wizard__node_ids
+msgid "All Node IDs"
+msgstr "全部节点 ID"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_instance__all_node_ids
+msgid "All Nodes"
+msgstr "所有节点"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_approval_wizard__allow_increase
+msgid "Allow Co-sign"
+msgstr "允许加签"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__allow_increase
+msgid "Allow Countersign"
+msgstr "允许加签"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__allow_custom_employee
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_step__allow_custom_employee
+msgid "Allow Custom Approver"
+msgstr "允许自定义审批人"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_wizard_line__allow_custom_employee
+msgid "Allow Custom Approvers"
+msgstr "允许自定义审批者"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_approval_wizard__allow_turn_to
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__allow_turn_to
+msgid "Allow Transfer"
+msgstr "允许转签"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_batch_wizard__no_approval_ids
+msgid "Already Processed"
+msgstr "已处理"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/wizard/batch_commit_wizard.py:0
+msgid "Already in approval"
+msgstr "已在审批中"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__company_ids
+msgid "Applicable Companies"
+msgstr "适用公司"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_model__form_view_ids
+msgid "Apply Form View"
+msgstr "应用表单视图"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_model__tree_view_id
+msgid "Apply Tree View"
+msgstr "应用列表视图"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_wizard_line__apply_document
+msgid "Apply to Document"
+msgstr "应用到单据"
+
+#. module: web_approval
+#: model:ir.ui.menu,name:web_approval.approval_flow_root
+msgid "Approval"
+msgstr "审批"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/models/base.py:0
+msgid "Approval %(state)s"
+msgstr "审批%(state)s"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__approval_can_run
+msgid "Approval Button"
+msgstr "审批按钮"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/models/approval_instance.py:0
+msgid "Approval Cancelled: %(doc)s"
+msgstr "审批已取消：%(doc)s"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_log__proposal
+msgid "Approval Comment"
+msgstr "审批意见"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_approval_wizard__proposal
+#: model_terms:ir.ui.view,arch_db:web_approval.view_web_approval_approval_wizard_form
+msgid "Approval Comments"
+msgstr "审批意见"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/models/base.py:0
+msgid "Approval Completed"
+msgstr "审批完成"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/models/approval_instance.py:0
+msgid "Approval Completed: %(doc)s"
+msgstr "审批完成：%(doc)s"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_instance__step_ids
+msgid "Approval Details"
+msgstr "审批明细"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__field_ids
+msgid "Approval Fields"
+msgstr "审批字段"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/form/approval_status/approval_status.xml:0
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_instance__flow_id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_link__flow_id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_monitor__flow_id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__flow_id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_proxy__flow_id
+msgid "Approval Flow"
+msgstr "审批流"
+
+#. module: web_approval
+#: model_terms:ir.ui.view,arch_db:web_approval.view_web_approval_flow_search
+msgid "Approval Flow Configuration"
+msgstr "审批流配置"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/xml/flow_control_panel.xml:0
+msgid "Approval Flow Diagram"
+msgstr "审批流程图"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_monitor__flow_name
+msgid "Approval Flow Name"
+msgstr "审批流名称"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/form/approval_status/approval_status.xml:0
+msgid "Approval Flow:"
+msgstr "审批流程："
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__form_view_id
+msgid "Approval Form View"
+msgstr "审批Form视图"
+
+#. module: web_approval
+#: model:ir.model,name:web_approval.model_web_approval_instance
+#: model:ir.model.fields,field_description:web_approval.field_res_partner__x_approval_instance_id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_wizard__instance_id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_log__instance_id
+msgid "Approval Instance"
+msgstr "审批实例"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/wizard/batch_commit_wizard.py:0
+#: model:ir.actions.act_window,name:web_approval.action_web_approval_instance
+#: model:ir.ui.menu,name:web_approval.menu_web_approval_instance
+msgid "Approval Instances"
+msgstr "审批实例"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__job_id
+msgid "Approval Job"
+msgstr "审批岗位"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_wizard__line_ids
+msgid "Approval Lines"
+msgstr "审批明细"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/form/approval_status/approval_status.xml:0
+#: model:ir.model,name:web_approval.model_web_approval_log
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_instance__log_ids
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_instance__step_log_ids
+msgid "Approval Log"
+msgstr "审批日志"
+
+#. module: web_approval
+#: model:ir.actions.act_window,name:web_approval.action_web_approval_model
+#: model:ir.model,name:web_approval.model_web_approval_model
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__model_id
+#: model:ir.ui.menu,name:web_approval.menu_action_web_approval_model
+#: model_terms:ir.ui.view,arch_db:web_approval.view_web_approval_model_form
+#: model_terms:ir.ui.view,arch_db:web_approval.view_web_approval_model_tree
+msgid "Approval Model"
+msgstr "审批模型"
+
+#. module: web_approval
+#: model:ir.actions.act_window,name:web_approval.action_web_approval_monitor
+#: model:ir.model,name:web_approval.model_web_approval_monitor
+#: model:ir.ui.menu,name:web_approval.menu_web_approval_monitor
+#: model:res.groups,name:web_approval.group_approval_monitor
+msgid "Approval Monitor"
+msgstr "审批监控"
+
+#. module: web_approval
+#: model:ir.model,name:web_approval.model_web_approval_node
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_approval_wizard__node_id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_log__node_id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_step__node_id
+msgid "Approval Node"
+msgstr "审批节点"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__out_count
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_step__out_count
+msgid "Approval Pass Count"
+msgstr "审批通过数"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/models/approval_step.py:0
+msgid "Approval Pending: %(node)s / %(doc)s"
+msgstr "待审批：%(node)s / %(doc)s"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/list/approval_status_tooltip/approval_status_list_field.xml:0
+msgid "Approval Progress"
+msgstr "审批进度"
+
+#. module: web_approval
+#: model:ir.actions.act_window,name:web_approval.action_web_approval_proxy
+#: model:ir.model,name:web_approval.model_web_approval_proxy
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_proxy_record__proxy_id
+#: model:ir.ui.menu,name:web_approval.menu_web_approval_proxy
+#: model_terms:ir.ui.view,arch_db:web_approval.view_web_approval_proxy_tree
+msgid "Approval Proxy"
+msgstr "审批代理"
+
+#. module: web_approval
+#: model:ir.model,name:web_approval.model_web_approval_proxy_record
+msgid "Approval Proxy Record"
+msgstr "审批代理记录"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_step__instance_id
+msgid "Approval Record"
+msgstr "审批记录"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/models/base.py:0
+msgid "Approval Rejected"
+msgstr "审批已驳回"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/models/approval_instance.py:0
+msgid "Approval Rejected: %(doc)s"
+msgstr "审批已驳回：%(doc)s"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_res_partner__x_approval_status
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_instance__state
+msgid "Approval Status"
+msgstr "审批状态"
+
+#. module: web_approval
+#: model:ir.model,name:web_approval.model_web_approval_step
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_approval_wizard__step_id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_log__step_id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_proxy_record__step_id
+msgid "Approval Step"
+msgstr "审批步骤"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/form/approval_status/approval_status_layer.xml:0
+msgid "Approval Step:"
+msgstr "审批步骤："
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_wizard_line__approval_type
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__approval_type
+msgid "Approval Type"
+msgstr "审批类型"
+
+#. module: web_approval
+#: model:ir.model,name:web_approval.model_web_approval_approval_wizard
+msgid "Approval Wizard"
+msgstr "审批向导"
+
+#. module: web_approval
+#: model:ir.model.fields,help:web_approval.field_web_approval_flow__approval_can_run
+msgid "Approval button"
+msgstr "审批按钮"
+
+#. module: web_approval
+#: model_terms:ir.ui.view,arch_db:web_approval.view_batch_approval_wizard_form
+msgid "Approval comment..."
+msgstr "审批意见..."
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/models/approval_instance.py:0
+#: code:addons/web_approval/wizard/batch_commit_wizard.py:0
+msgid "Approval completed"
+msgstr "审批完成"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/wizard/commit_wizard.py:0
+msgid "Approval node %(node)s: job %(job)s has no employees."
+msgstr "审批节点 %(node)s：岗位 %(job)s 下没有员工。"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/wizard/commit_wizard.py:0
+msgid "Approval node %(node)s: no employees found on configured fields (%(fields)s)."
+msgstr "审批节点 %(node)s：配置的字段（%(fields)s）上没有找到员工。"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/wizard/commit_wizard.py:0
+msgid "Approval path is not unique or does not exist!"
+msgstr "审批路径不唯一或不存在！"
+
+#. module: web_approval
+#: model:ir.actions.server,name:web_approval.cron_approval_service_node_ir_actions_server
+msgid "Approval: Auto-approve Service Nodes"
+msgstr "审批：自动通过服务节点"
+
+#. module: web_approval
+#: model:ir.actions.server,name:web_approval.cron_auto_generate_approval_instance_ir_actions_server
+msgid "Approval: Auto-generate Approval Records"
+msgstr "审批：自动生成审批记录"
+
+#. module: web_approval
+#: model:ir.actions.server,name:web_approval.cron_compute_approval_proxy_state_ir_actions_server
+msgid "Approval: Calculate Approval Proxy Status"
+msgstr "审批：计算审批代理状态"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/models/base.py:0
+msgid "Approval：%s"
+msgstr "审批：%s"
+
+#. module: web_approval
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_approval_wizard__action__accept
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_approval_wizard__action_copy__accept
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_batch_wizard__action__accept
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_log__action__accept
+msgid "Approve"
+msgstr "同意"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/form/approval_method/approval_method_field.js:0
+msgid "Approve Order"
+msgstr "批准订单"
+
+#. module: web_approval
+#: model:ir.ui.menu,name:web_approval.menu_web_approval_approvaled
+msgid "Approved"
+msgstr "已审批"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_log__employee_id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_step__employee_ids
+msgid "Approver"
+msgstr "审批人"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/form/approval_status/approval_status_layer.xml:0
+msgid "Approver:"
+msgstr "审批人："
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_wizard_line__employee_ids
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__employee_ids
+#: model_terms:ir.ui.view,arch_db:web_approval.view_web_approval_commit_wizard_form
+msgid "Approvers"
+msgstr "审批人"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/form/approval_method/approval_method_field.js:0
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_instance__active
+msgid "Archive"
+msgstr "归档"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/form/approval_method/approval_method_field.js:0
+msgid "Archive/Unarchive"
+msgstr "归档/取消归档"
+
+#. module: web_approval
+#: model_terms:ir.ui.view,arch_db:web_approval.view_web_approval_flow_form
+msgid "Are you sure you want to cancel disabling?"
+msgstr "确定要取消禁用吗？"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/models/base.py:0
+msgid "Are you sure you want to cancel this approval?"
+msgstr "确定要取消该审批吗？"
+
+#. module: web_approval
+#: model_terms:ir.ui.view,arch_db:web_approval.view_web_approval_flow_form
+msgid "Are you sure you want to deprecate?"
+msgstr "确认废弃吗？"
+
+#. module: web_approval
+#: model_terms:ir.ui.view,arch_db:web_approval.view_web_approval_flow_form
+msgid "Are you sure you want to disable?"
+msgstr "确认停用吗？"
+
+#. module: web_approval
+#: model_terms:ir.ui.view,arch_db:web_approval.view_web_approval_flow_form
+msgid "Are you sure you want to reset to draft?"
+msgstr "确认重置为草稿吗？"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_step__active_date
+msgid "Arrival Time"
+msgstr "到达时间"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/form/approval_status/approval_status_layer.xml:0
+msgid "Arrival Time:"
+msgstr "到达时间："
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_approval_wizard__attachment_ids
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_log__attachment_ids
+msgid "Attachments"
+msgstr "附件"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__approval_auto_run
+msgid "Auto-execute After Approval"
+msgstr "审批后自动执行"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__approval_refuse_auto_run
+msgid "Auto-execute After Rejection"
+msgstr "拒绝后自动执行"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__approval_before_run
+msgid "Auto-execute Before Submit"
+msgstr "提交前自动执行"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__approval_cancel_auto_run
+msgid "Auto-execute on Cancel Approval"
+msgstr "取消审批时自动执行"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_wizard__flow_ids
+msgid "Available Flows"
+msgstr "可选审批流"
+
+#. module: web_approval
+#: model:ir.model,name:web_approval.model_base
+msgid "Base"
+msgstr "基础"
+
+#. module: web_approval
+#: model:ir.actions.act_window,name:web_approval.action_batch_approval_wizard
+#: model_terms:ir.ui.view,arch_db:web_approval.view_batch_approval_wizard_form
+msgid "Batch Approval"
+msgstr "批量审批"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/wizard/batch_approval_wizard.py:0
+msgid "Batch Approval Result"
+msgstr "批量审批结果"
+
+#. module: web_approval
+#: model:ir.model,name:web_approval.model_web_approval_batch_wizard
+msgid "Batch Approval Wizard"
+msgstr "批量审批向导"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_instance__sequence
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_log__sequence
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_step__sequence
+msgid "Batch No."
+msgstr "批号"
+
+#. module: web_approval
+#: model_terms:ir.ui.view,arch_db:web_approval.view_approval_instance_tree
+msgid "Batch Submit"
+msgstr "批量提交"
+
+#. module: web_approval
+#: model:ir.actions.act_window,name:web_approval.action_batch_commit_wizard
+#: model_terms:ir.ui.view,arch_db:web_approval.view_batch_commit_wizard_form
+msgid "Batch Submit Approval"
+msgstr "批量提交审批"
+
+#. module: web_approval
+#: model:ir.model,name:web_approval.model_web_approval_commit_batch_wizard
+msgid "Batch Submit Approval Wizard"
+msgstr "批量提交审批向导"
+
+#. module: web_approval
+#: model:ir.model,name:web_approval.model_web_approval_commit_batch_wizard_line
+msgid "Batch Submit Approval Wizard Line"
+msgstr "批量提交审批向导明细"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/wizard/batch_commit_wizard.py:0
+msgid "Batch Submit Result"
+msgstr "批量提交结果"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/form/approval_method/approval_method_field.js:0
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_log__action__cancel
+#: model_terms:ir.ui.view,arch_db:web_approval.view_batch_approval_wizard_form
+#: model_terms:ir.ui.view,arch_db:web_approval.view_batch_commit_wizard_form
+msgid "Cancel"
+msgstr "取消"
+
+#. module: web_approval
+#: model_terms:ir.ui.view,arch_db:web_approval.view_web_approval_flow_form
+msgid "Cancel Disabling"
+msgstr "取消禁用"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/list/approval_status_tooltip/approval_status_list_field.js:0
+#: model:ir.model.fields.selection,name:web_approval.selection__res_partner__x_approval_state__cancel
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_instance__state__cancel
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_step__state__cancel
+msgid "Cancelled"
+msgstr "取消"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/models/base.py:0
+msgid "Cancel：%sCancel Approval"
+msgstr "取消：%s取消审批"
+
+#. module: web_approval
+#: model:ir.model.fields,help:web_approval.field_web_approval_flow__approval_after_cnt_run
+msgid "Cannot be executed during approval, such as modifying, deleting, etc., separated by commas"
+msgstr "审批期间禁止执行的方法，如修改、删除等，多个用逗号分隔"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/wizard/batch_commit_wizard.py:0
+msgid "Cannot be submitted in current state"
+msgstr "当前状态不能提交"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/flow_form_view.js:0
+msgid "Cannot start editing: %s"
+msgstr "无法进入修改：%s"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/xml/flow_diagram_info.xml:0
+msgid "Click a node or link in the diagram to view or set approval information"
+msgstr "请点击图中的节点或连线，查看或设置审批信息"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/xml/flow_control_panel.xml:0
+#: model_terms:ir.ui.view,arch_db:web_approval.view_web_approval_approval_wizard_form
+#: model_terms:ir.ui.view,arch_db:web_approval.view_web_approval_commit_wizard_form
+msgid "Close"
+msgstr "关闭"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/xml/flow_control_panel.xml:0
+msgid "Close diagram"
+msgstr "关闭流程图"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_approval_wizard__increase_employee_ids
+msgid "Co-sign Approvers"
+msgstr "加签审批人"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_approval_wizard__show_increase
+msgid "Co-sign at Same Time"
+msgstr "同时加签"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_batch_wizard__proposal
+msgid "Comment"
+msgstr "意见"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_wizard__company_ids
+msgid "Companies"
+msgstr "公司"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_instance__company_id
+msgid "Company"
+msgstr "公司"
+
+#. module: web_approval
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_instance__state__done
+msgid "Completed"
+msgstr "完成"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_step__pass_date
+msgid "Completion Time"
+msgstr "完成时间"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/form/approval_status/approval_status_layer.xml:0
+msgid "Completion Time:"
+msgstr "完成时间："
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__condition
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_link__condition
+msgid "Condition"
+msgstr "条件"
+
+#. module: web_approval
+#: model:ir.module.module,summary:base.module_web_approval
+msgid "Configurable visual approval workflows for any Odoo model"
+msgstr "可为任意 Odoo 模型配置的可视化审批流"
+
+#. module: web_approval
+#: model:ir.ui.menu,name:web_approval.menu_config_root
+msgid "Configuration"
+msgstr "配置"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/form/approval_method/approval_method_field.js:0
+#: model_terms:ir.ui.view,arch_db:web_approval.view_batch_approval_wizard_form
+#: model_terms:ir.ui.view,arch_db:web_approval.view_web_approval_approval_wizard_form
+#: model_terms:ir.ui.view,arch_db:web_approval.view_web_approval_flow_form
+msgid "Confirm"
+msgstr "确认"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/form/approval_method/approval_method_field.js:0
+msgid "Confirm Order"
+msgstr "确认订单"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_approval_wizard__create_uid
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_batch_wizard__create_uid
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_batch_wizard__create_uid
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_batch_wizard_line__create_uid
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_wizard__create_uid
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_wizard_line__create_uid
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__create_uid
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_instance__create_uid
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_link__create_uid
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_log__create_uid
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_model__create_uid
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__create_uid
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_proxy__create_uid
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_proxy_record__create_uid
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_step__create_uid
+msgid "Created by"
+msgstr "创建人"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_approval_wizard__create_date
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_batch_wizard__create_date
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_batch_wizard__create_date
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_batch_wizard_line__create_date
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_wizard__create_date
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_wizard_line__create_date
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__create_date
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_instance__create_date
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_link__create_date
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_log__create_date
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_model__create_date
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__create_date
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_proxy__create_date
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_proxy_record__create_date
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_step__create_date
+msgid "Created on"
+msgstr "创建时间"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_instance__current_step_ids
+msgid "Current Approval Details"
+msgstr "当前审批明细"
+
+#. module: web_approval
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_log__action__proxy
+msgid "Delegate"
+msgstr "代理"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/form/approval_method/approval_method_field.js:0
+msgid "Delete"
+msgstr "删除"
+
+#. module: web_approval
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_node__approval_type__department_head
+msgid "Department Head"
+msgstr "部门领导"
+
+#. module: web_approval
+#: model_terms:ir.ui.view,arch_db:web_approval.view_web_approval_flow_form
+msgid "Deprecate"
+msgstr "废弃"
+
+#. module: web_approval
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_flow__state__deprecated
+msgid "Deprecated"
+msgstr "弃用"
+
+#. module: web_approval
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_node__approval_type__parent
+msgid "Direct Manager"
+msgstr "直属领导"
+
+#. module: web_approval
+#: model_terms:ir.ui.view,arch_db:web_approval.view_web_approval_flow_form
+msgid "Disable"
+msgstr "停用"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__is_disabled
+msgid "Disabled"
+msgstr "是否停用"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_ir_model_fields__display_name
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_approval_wizard__display_name
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_approvaled__display_name
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_batch_wizard__display_name
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit__display_name
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_batch_wizard__display_name
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_batch_wizard_line__display_name
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_wizard__display_name
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_wizard_line__display_name
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__display_name
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_instance__display_name
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_link__display_name
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_log__display_name
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_model__display_name
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_monitor__display_name
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__display_name
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_proxy__display_name
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_proxy_record__display_name
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_step__display_name
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_wait__display_name
+msgid "Display Name"
+msgstr "显示名称"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_model__dont_repeat_approval
+msgid "Do Not Repeat Approval"
+msgstr "不重复审批"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_instance__model_name
+msgid "Document"
+msgstr "单据"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_res_partner__x_approval_state
+msgid "Document Approval Status"
+msgstr "单据审批状态"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_wizard__res_id
+msgid "Document ID"
+msgstr "单据 ID"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_batch_wizard__model_name
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_wizard__res_model
+msgid "Document Model"
+msgstr "单据模型"
+
+#. module: web_approval
+#: model:ir.model.fields,help:web_approval.field_web_approval_flow__multi_stage_approval
+#: model:ir.model.fields,help:web_approval.field_web_approval_model__multi_stage_approval
+msgid "Documents at different stages or statuses can execute different approval flows"
+msgstr "不同阶段或状态的单据可执行不同的审批流"
+
+#. module: web_approval
+#: model:ir.model.fields,help:web_approval.field_web_approval_link__condition
+msgid "Domain format string"
+msgstr "Domain 格式字符串"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/list/approval_status_tooltip/approval_status_list_field.js:0
+#: model:ir.model.fields.selection,name:web_approval.selection__res_partner__x_approval_state__done
+msgid "Done"
+msgstr "完成"
+
+#. module: web_approval
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_flow__state__draft
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_step__state__draft
+msgid "Draft"
+msgstr "草稿"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/form/approval_method/approval_method_field.js:0
+msgid "Duplicate"
+msgstr "复制"
+
+#. module: web_approval
+#: model:ir.model.fields,help:web_approval.field_web_approval_flow__history
+msgid "During automatic approval record creation, if the record ID is in this list, no approval record will be automatically created"
+msgstr "自动创建审批记录时，若记录 ID 在此列表中，则不会自动创建审批记录"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/flow_form_view.js:0
+msgid "Edit mode enabled. Click a node to change its approval settings, then click \"Save and Activate\" when finished."
+msgstr "已进入编辑模式。点击节点修改审批设置，完成后点「保存并启用」。"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/xml/flow_control_panel.xml:0
+msgid "Edit mode: click a node to set approvers, approval type and conditions, and click a link to set the transition condition; then click \"Save Node\" or \"Save Link\" on the right. Hover a node to add or delete nodes, and drag from a connection point to draw links. When finished, click \"Save Diagram\"; to make the flow effective, click \"Save and Activate\"."
+msgstr "编辑模式：点击节点可设置审批人、审批类型和条件，点击连线可设置流转条件，改完点右侧「保存节点」或「保存连接」；鼠标移到节点上可添加或删除节点、拖动连接点连线。全部改完后点「保存流程图」；如需让流程生效，再点「保存并启用」。"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_model__modify_field_ids
+msgid "Editable Fields"
+msgstr "可编辑字段"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__mail_notify_on_enter
+msgid "Email on Arrival"
+msgstr "到达时发邮件"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__mail_notify_cancel
+msgid "Email on Cancel"
+msgstr "取消时发邮件"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__mail_notify_done
+msgid "Email on Complete"
+msgstr "完成时发邮件"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__mail_notify_refuse
+msgid "Email on Reject"
+msgstr "驳回时发邮件"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_proxy__employee_id
+msgid "Employee"
+msgstr "员工"
+
+#. module: web_approval
+#. odoo-javascript
+#. odoo-python
+#: code:addons/web_approval/models/approval_flow.py:0
+#: code:addons/web_approval/models/approval_instance.py:0
+#: code:addons/web_approval/models/approval_node.py:0
+#: code:addons/web_approval/static/src/js/flow_diagram.js:0
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_log__action__end
+msgid "End"
+msgstr "结束"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_proxy__date_to
+msgid "End Date"
+msgstr "截止日期"
+
+#. module: web_approval
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_node__ttype__end
+msgid "End Node"
+msgstr "结束节点"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/wizard/batch_approval_wizard.py:0
+#: code:addons/web_approval/wizard/batch_commit_wizard.py:0
+msgid "Errors:"
+msgstr "错误："
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__cancel_action
+msgid "Execute on Cancel"
+msgstr "取消时执行"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__done_action
+msgid "Execute on Complete"
+msgstr "完成时执行"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__refuse_action
+msgid "Execute on Reject"
+msgstr "驳回时执行"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__commit_action
+msgid "Execute on Submit"
+msgstr "提交时执行"
+
+#. module: web_approval
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_proxy__state__expire
+msgid "Expired"
+msgstr "过期"
+
+#. module: web_approval
+#: model:ir.model,name:web_approval.model_ir_model_fields
+msgid "Field"
+msgstr "字段"
+
+#. module: web_approval
+#: model:ir.model,name:web_approval.model_web_approval_flow
+msgid "Flow Configuration"
+msgstr "流程配置"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/form/approval_status/approval_status.xml:0
+msgid "Flow Diagram"
+msgstr "流程图"
+
+#. module: web_approval
+#: model_terms:ir.ui.view,arch_db:web_approval.view_web_approval_link_form_diagram
+#: model_terms:ir.ui.view,arch_db:web_approval.view_web_approval_node_form_diagram
+msgid "Flow Diagram Use"
+msgstr "流程图用途"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_wizard__flow_id
+msgid "Flow Name"
+msgstr "流程名称"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_wizard__flow_version
+msgid "Flow Version"
+msgstr "流程版本号"
+
+#. module: web_approval
+#: model:ir.model.fields,help:web_approval.field_web_approval_node__parent_level
+msgid "For Direct Manager type: 1=direct manager, 2=manager's manager, 3=two levels up, etc."
+msgstr "直属领导类型：1=直属领导，2=上级的上级，3=再上一级，以此类推"
+
+#. module: web_approval
+#: model:ir.model.fields,help:web_approval.field_web_approval_node__ttype_copy
+msgid "For UI control"
+msgstr "用于界面控制"
+
+#. module: web_approval
+#: model:ir.model.fields,help:web_approval.field_web_approval_commit_wizard_line__apply_document
+msgid "For many2many fields, all approvers are written back; for many2one, only the first approver is written back."
+msgstr "many2many 字段会回写全部审批人；many2one 字段只回写第一个审批人。"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__approval_cnt_run
+msgid "Forbidden After Approval"
+msgstr "审批后禁止"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__approval_before_cnt_run
+msgid "Forbidden Before Submit"
+msgstr "提交前禁止"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__approval_after_cnt_run
+msgid "Forbidden During Approval"
+msgstr "审批中禁止"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_approvaled__form_view_id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit__form_view_id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_monitor__form_view_id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_wait__form_view_id
+msgid "Form View"
+msgstr "表单视图"
+
+#. module: web_approval
+#: model:ir.model.fields,help:web_approval.field_web_approval_flow__approval_cnt_run
+msgid "Functions that cannot be executed after the approval flow is completed, such as modifying, deleting, etc., separated by commas"
+msgstr "审批流完成后禁止执行的方法，如修改、删除等，多个用逗号分隔"
+
+#. module: web_approval
+#: model_terms:ir.ui.view,arch_db:web_approval.view_web_approval_monitor_kanban
+#: model_terms:ir.ui.view,arch_db:web_approval.view_web_approval_wait_kanban
+msgid "Go to Approve"
+msgstr "去审批"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_link__graph_id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__graph_id
+msgid "Graph"
+msgstr "图表"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/models/approval_instance.py:0
+msgid "Hello,"
+msgstr "您好，"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_ir_model_fields__id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_approval_wizard__id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_approvaled__id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_batch_wizard__id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit__id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_batch_wizard__id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_batch_wizard_line__id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_wizard__id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_wizard_line__id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_instance__id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_link__id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_log__id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_model__id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_monitor__id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_proxy__id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_proxy_record__id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_step__id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_wait__id
+msgid "ID"
+msgstr "ID"
+
+#. module: web_approval
+#: model:ir.model.fields,help:web_approval.field_web_approval_log__is_repeat
+msgid "If the flow does not allow repeated approval, this field is True for all but the first approval of the same user. Used to hide this record when displaying approval logs."
+msgstr "若流程不允许重复审批，同一用户除第一次审批外该字段为 True，用于显示审批日志时隐藏该记录。"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/list/approval_status_tooltip/approval_status_list_field.js:0
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_instance__state__approvaling
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_step__state__active
+msgid "In Approval"
+msgstr "审批中"
+
+#. module: web_approval
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_flow__state__using
+msgid "In Use"
+msgstr "使用中"
+
+#. module: web_approval
+#: model:ir.model.fields.selection,name:web_approval.selection__res_partner__x_approval_state__approvaling
+msgid "In approval"
+msgstr "审批中"
+
+#. module: web_approval
+#: model:ir.model.fields,help:web_approval.field_web_approval_model__dont_repeat_approval
+msgid "In the same approval flow, if the same approver needs to approve multiple times, they only need to approve once"
+msgstr "同一审批流中，同一审批人需多次审批时只需审批一次"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__in_action
+msgid "Incoming Action"
+msgstr "迁入动作"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__in_condition
+msgid "Incoming Constraint"
+msgstr "迁入约束"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__in_link_ids
+msgid "Incoming Links"
+msgstr "迁入连线"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_log__is_repeat
+msgid "Is Repeat"
+msgstr "是否重复"
+
+#. module: web_approval
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_node__approval_type__jobs
+msgid "Job Position"
+msgstr "岗位"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_approval_wizard__write_uid
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_batch_wizard__write_uid
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_batch_wizard__write_uid
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_batch_wizard_line__write_uid
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_wizard__write_uid
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_wizard_line__write_uid
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__write_uid
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_instance__write_uid
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_link__write_uid
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_log__write_uid
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_model__write_uid
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__write_uid
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_proxy__write_uid
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_proxy_record__write_uid
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_step__write_uid
+msgid "Last Updated by"
+msgstr "最后更新人"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_approval_wizard__write_date
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_batch_wizard__write_date
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_batch_wizard__write_date
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_batch_wizard_line__write_date
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_wizard__write_date
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_wizard_line__write_date
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__write_date
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_instance__write_date
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_link__write_date
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_log__write_date
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_model__write_date
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__write_date
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_proxy__write_date
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_proxy_record__write_date
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_step__write_date
+msgid "Last Updated on"
+msgstr "最后更新时间"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_wizard_line__layer
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_step__layer
+msgid "Layer"
+msgstr "层次"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/wizard/commit_wizard.py:0
+msgid "Level %(level)s manager not found for employee %(employee)s."
+msgstr "未找到员工 %(employee)s 的第 %(level)s 级领导。"
+
+#. module: web_approval
+#: model:ir.model.fields,help:web_approval.field_web_approval_model__tree_view_id
+msgid "List view for approval navigation"
+msgstr "用于审批跳转的列表视图"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/form/approval_method/approval_method_field.js:0
+msgid "Lock"
+msgstr "锁定"
+
+#. module: web_approval
+#: model:ir.model.fields,help:web_approval.field_web_approval_flow__approval_before_cnt_run
+msgid "Methods forbidden before approval, such as creating associated documents, etc., only one method name; note, must be a method without required parameters"
+msgstr "审批前禁止的方法，如创建关联单据等，只能填一个方法名；注意必须是无必填参数的方法"
+
+#. module: web_approval
+#: model:ir.model.fields,help:web_approval.field_web_approval_flow__approval_cancel_auto_run
+msgid "Methods to auto-execute after the approval flow is cancelled, such as reviewing, confirming, etc., separated by commas"
+msgstr "审批流取消后自动执行的方法，如审核、确认等，多个用逗号分隔"
+
+#. module: web_approval
+#: model:ir.model.fields,help:web_approval.field_web_approval_flow__approval_auto_run
+msgid "Methods to auto-execute after the approval flow is completed, such as creating associated documents, etc., only one method name; note, must be a method without required parameters"
+msgstr "审批流完成后自动执行的方法，如创建关联单据等，只能填一个方法名；注意必须是无必填参数的方法"
+
+#. module: web_approval
+#: model:ir.model.fields,help:web_approval.field_web_approval_flow__approval_refuse_auto_run
+msgid "Methods to auto-execute after the approval flow is rejected, such as creating associated documents, etc., only one method name; note, must be a method without required parameters"
+msgstr "审批流驳回后自动执行的方法，如创建关联单据等，只能填一个方法名；注意必须是无必填参数的方法"
+
+#. module: web_approval
+#: model:ir.model.fields,help:web_approval.field_web_approval_flow__approval_before_run
+msgid "Methods to auto-execute before submitting the approval flow, such as creating associated documents, etc., only one method name; note, must be a method without required parameters"
+msgstr "提交审批流前自动执行的方法，如创建关联单据等，只能填一个方法名；注意必须是无必填参数的方法"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/wizard/commit_wizard.py:0
+msgid "Missing document information; cannot submit for approval."
+msgstr "缺少单据信息，无法提交审批。"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_approvaled__res_model
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit__res_model
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_batch_wizard_line__res_model
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_instance__res_model
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_link__model_id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_model__model_id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_monitor__res_model
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__model_id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_step__res_model
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_wait__res_model
+msgid "Model"
+msgstr "模型"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_approvaled__model_name
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit__model_name
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__model_name
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_link__model_name
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_model__model_name
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_monitor__model_name
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__model_name
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_wait__model_name
+msgid "Model Name"
+msgstr "模型名称"
+
+#. module: web_approval
+#: model:ir.model.fields,help:web_approval.field_web_approval_node__in_action
+#: model:ir.model.fields,help:web_approval.field_web_approval_node__out_action
+msgid "Model method name"
+msgstr "模型方法名"
+
+#. module: web_approval
+#: model:ir.model.constraint,message:web_approval.constraint_web_approval_model_model_id_uniq
+msgid "Model must be unique!"
+msgstr "模型必须唯一！"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/form/approval_method/approval_method_field.js:0
+msgid "Modify"
+msgstr "修改"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__multi_stage_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_model__multi_stage_approval
+msgid "Multi-stage Approval"
+msgstr "多阶段审批"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__multi_stage_field_id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_instance__multi_stage_field_id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_model__multi_stage_field_id
+msgid "Multi-stage Approval Field"
+msgstr "多阶段审批字段"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__multi_stage_value
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_instance__multi_stage_value
+msgid "Multi-stage Approval Field Value"
+msgstr "多阶段审批字段值"
+
+#. module: web_approval
+#: model:ir.ui.menu,name:web_approval.menu_my_approval
+msgid "My Approvals"
+msgstr "我的审批"
+
+#. module: web_approval
+#: model:ir.actions.act_window,name:web_approval.action_web_approval_approvaled
+#: model:ir.model,name:web_approval.model_web_approval_approvaled
+msgid "My Approved"
+msgstr "我的已审批"
+
+#. module: web_approval
+#: model:ir.model,name:web_approval.model_web_approval_wait
+msgid "My Pending Approvals"
+msgstr "我的待审批"
+
+#. module: web_approval
+#: model:ir.actions.act_window,name:web_approval.action_web_approval_commit
+#: model:ir.model,name:web_approval.model_web_approval_commit
+#: model:ir.ui.menu,name:web_approval.menu_web_approval_commit
+msgid "My Submitted Approvals"
+msgstr "我提交的审批"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__name
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__name
+msgid "Name"
+msgstr "名称"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_batch_wizard__need_approval_ids
+#: model_terms:ir.ui.view,arch_db:web_approval.view_batch_approval_wizard_form
+msgid "Needs Your Approval"
+msgstr "需要您审批"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/wizard/batch_commit_wizard.py:0
+msgid "No eligible approval flow"
+msgstr "没有符合条件的审批流"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/wizard/batch_commit_wizard.py:0
+msgid "No eligible approval flow for this record."
+msgstr "该单据没有符合条件的审批流。"
+
+#. module: web_approval
+#: model_terms:ir.actions.act_window,help:web_approval.action_web_approval_monitor
+msgid "No pending approval documents."
+msgstr "没有待审批的单据。"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/wizard/batch_approval_wizard.py:0
+msgid "No records selected."
+msgstr "未选择记录。"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/wizard/batch_commit_wizard.py:0
+msgid "No records to submit."
+msgstr "没有可提交的记录。"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_wizard_line__node_id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_step__name
+msgid "Node"
+msgstr "节点"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/xml/flow_diagram_info.xml:0
+msgid "Node Settings"
+msgstr "节点设置"
+
+#. module: web_approval
+#: model:ir.model,name:web_approval.model_web_approval_link
+msgid "Node Transition"
+msgstr "节点迁移"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__link_ids
+#: model_terms:ir.ui.view,arch_db:web_approval.view_web_approval_flow_form
+msgid "Node Transitions"
+msgstr "节点迁移"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_wizard_line__ttype
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__ttype
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__ttype_copy
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_step__ttype
+msgid "Node Type"
+msgstr "节点类型"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__node_ids
+#: model_terms:ir.ui.view,arch_db:web_approval.view_web_approval_flow_form
+msgid "Nodes"
+msgstr "节点"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/wizard/commit_wizard.py:0
+msgid "None"
+msgstr "无"
+
+#. module: web_approval
+#: model_terms:ir.ui.view,arch_db:web_approval.view_web_approval_flow_form
+msgid "Once confirmed, the approval process cannot be modified. Are you sure?"
+msgstr "确认后审批流程将不能修改，确定吗？"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/models/approval_instance.py:0
+msgid "Open Document"
+msgstr "打开单据"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__out_action
+msgid "Outgoing Action"
+msgstr "迁出动作"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__service_out_action
+msgid "Outgoing Condition or Action"
+msgstr "迁出条件或动作"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__out_condition
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_step__out_condition
+msgid "Outgoing Constraint"
+msgstr "迁出约束"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__out_link_ids
+msgid "Outgoing Links"
+msgstr "迁出连线"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__parent_level
+msgid "Parent Level"
+msgstr "领导层级"
+
+#. module: web_approval
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_step__state__pass
+msgid "Passed"
+msgstr "已通过"
+
+#. module: web_approval
+#: model:ir.model.fields.selection,name:web_approval.selection__res_partner__x_approval_state__pause
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_instance__state__pause
+msgid "Paused"
+msgstr "暂停"
+
+#. module: web_approval
+#: model:ir.actions.act_window,name:web_approval.action_web_approval_wait
+#: model:ir.ui.menu,name:web_approval.menu_web_approval_wait
+msgid "Pending Approval"
+msgstr "待审批"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_batch_wizard__need_count
+msgid "Pending Count"
+msgstr "待审批数量"
+
+#. module: web_approval
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_instance__state__draft
+msgid "Pending Submission"
+msgstr "待提交"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/wizard/commit_wizard.py:0
+msgid "Please select an approval flow to load nodes and approvers first."
+msgstr "请先选择审批流以加载节点和审批人。"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/wizard/commit_wizard.py:0
+msgid "Please select an approval flow."
+msgstr "请选择审批流。"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/wizard/commit_wizard.py:0
+msgid "Please specify approvers for node: %s!"
+msgstr "请为节点指定审批人：%s！"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__position_x
+msgid "Position X"
+msgstr "X 坐标"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__position_y
+msgid "Position Y"
+msgstr "Y 坐标"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__in_count
+msgid "Predecessor Node Approval Pass Count"
+msgstr "前置节点审批通过数"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/form/approval_method/approval_method_field.js:0
+msgid "Preview"
+msgstr "预览"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_proxy_record__employee_id
+msgid "Principal"
+msgstr "被代理人"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/form/approval_method/approval_method_field.js:0
+msgid "Print"
+msgstr "打印"
+
+#. module: web_approval
+#: model:ir.actions.act_window,name:web_approval.action_web_approval_flow
+#: model:ir.ui.menu,name:web_approval.menu_action_web_approval_flow
+#: model_terms:ir.ui.view,arch_db:web_approval.view_web_approval_flow_form
+#: model_terms:ir.ui.view,arch_db:web_approval.view_web_approval_flow_tree
+msgid "Process Configuration"
+msgstr "流程配置"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_proxy__proxy_employee_id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_proxy_record__proxy_employee_id
+msgid "Proxy"
+msgstr "代理"
+
+#. module: web_approval
+#: model:ir.model.fields,help:web_approval.field_web_approval_node__field_ids
+msgid "Read employees from multiple fields on the document (many2one / many2many pointing to hr.employee), merge and deduplicate as approvers."
+msgstr "从单据上多个字段（指向 hr.employee 的 many2one / many2many）读取员工，合并去重后作为审批人。"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_batch_wizard_line__reason
+msgid "Reason"
+msgstr "原因"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_batch_wizard_line__name
+msgid "Record"
+msgstr "记录"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_approvaled__count
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit__count
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_monitor__count
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_wait__count
+msgid "Record Count"
+msgstr "记录数量"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_approvaled__res_ids
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_batch_wizard_line__res_id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_instance__res_id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_step__res_id
+msgid "Record ID"
+msgstr "记录 ID"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit__res_ids
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_monitor__res_ids
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_wait__res_ids
+msgid "Record IDs"
+msgstr "记录 ID"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__history
+msgid "Record IDs Present at Confirmation"
+msgstr "确认时已存在的记录 ID"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_batch_wizard__line_ids
+msgid "Records"
+msgstr "记录"
+
+#. module: web_approval
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_approval_wizard__action__refuse
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_approval_wizard__action_copy__refuse
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_batch_wizard__action__refuse
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_log__action__refuse
+msgid "Reject"
+msgstr "拒绝"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/list/approval_status_tooltip/approval_status_list_field.js:0
+#: model:ir.model.fields.selection,name:web_approval.selection__res_partner__x_approval_state__refuse
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_instance__state__refuse
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_step__state__refuse
+msgid "Rejected"
+msgstr "驳回"
+
+#. module: web_approval
+#: model_terms:ir.ui.view,arch_db:web_approval.view_web_approval_flow_form
+msgid "Reset to Draft"
+msgstr "重置为草稿"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/xml/flow_control_panel.xml:0
+msgid "Save Diagram"
+msgstr "保存流程图"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/xml/flow_diagram_info.xml:0
+msgid "Save Link"
+msgstr "保存连接"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/xml/flow_diagram_info.xml:0
+msgid "Save Node"
+msgstr "保存节点"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/xml/flow_control_panel.xml:0
+msgid "Save and Activate"
+msgstr "保存并启用"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/xml/flow_control_panel.xml:0
+msgid "Save the flow first (choose the approval model, enter a name and click Save), then open the flow diagram to set up nodes."
+msgstr "请先保存流程（选择审批模型、填写名称后点保存），再打开流程图设置节点。"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/form/approval_method/approval_method_field.js:0
+msgid "Send Message"
+msgstr "发送消息"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/form/approval_method/approval_method_field.js:0
+msgid "Send Quotation"
+msgstr "发送报价单"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/form/approval_method/approval_method_field.js:0
+msgid "Send RFQ"
+msgstr "发送询价单"
+
+#. module: web_approval
+#: model:ir.model.fields,help:web_approval.field_web_approval_flow__mail_notify_cancel
+msgid "Send email to the submitter when the approval flow is cancelled."
+msgstr "审批流取消时给提交人发送邮件。"
+
+#. module: web_approval
+#: model:ir.model.fields,help:web_approval.field_web_approval_flow__mail_notify_done
+msgid "Send email to the submitter when the approval flow is completed."
+msgstr "审批流完成时给提交人发送邮件。"
+
+#. module: web_approval
+#: model:ir.model.fields,help:web_approval.field_web_approval_flow__mail_notify_refuse
+msgid "Send email to the submitter when the approval flow is rejected."
+msgstr "审批流驳回时给提交人发送邮件。"
+
+#. module: web_approval
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_node__ttype__service
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_node__ttype_copy__service
+msgid "Service Node"
+msgstr "服务节点"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/form/approval_method/approval_method_field.js:0
+msgid "Set to Quotation"
+msgstr "设为报价单"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/form/approval_method/approval_method_field.js:0
+msgid "Set to RFQ"
+msgstr "设为询价单"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/form/approval_status/approval_status_log.xml:0
+msgid "Show All"
+msgstr "展开全部"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/form/approval_status/approval_status_log.xml:0
+msgid "Show Summary"
+msgstr "收起"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__size_height
+msgid "Size Height"
+msgstr "高度"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_node__size_width
+msgid "Size Width"
+msgstr "宽度"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_batch_wizard__skip_count
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_commit_batch_wizard_line__state__skip
+msgid "Skipped"
+msgstr "已跳过"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_batch_wizard__skip_count
+msgid "Skipped Count"
+msgstr "跳过数量"
+
+#. module: web_approval
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_node__in_condition__some
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_node__out_condition__some
+msgid "Some"
+msgstr "部份"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_link__source_node_id
+msgid "Source Node"
+msgstr "源节点"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_link__source_port
+msgid "Source Port"
+msgstr "源连接桩"
+
+#. module: web_approval
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_node__approval_type__employees
+msgid "Specified Employees"
+msgstr "指定人员"
+
+#. module: web_approval
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_node__approval_type__field
+msgid "Specified Field"
+msgstr "指定字段"
+
+#. module: web_approval
+#. odoo-javascript
+#. odoo-python
+#: code:addons/web_approval/models/approval_flow.py:0
+#: code:addons/web_approval/models/approval_instance.py:0
+#: code:addons/web_approval/models/approval_node.py:0
+#: code:addons/web_approval/static/src/js/flow_diagram.js:0
+msgid "Start"
+msgstr "开始"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_proxy__date_from
+msgid "Start Date"
+msgstr "开始日期"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/xml/flow_control_panel.xml:0
+msgid "Start Editing"
+msgstr "开始修改"
+
+#. module: web_approval
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_node__ttype__start
+msgid "Start Node"
+msgstr "开始节点"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_batch_wizard_line__state
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__state
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_proxy__state
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_step__state
+msgid "Status"
+msgstr "状态"
+
+#. module: web_approval
+#: model:ir.model.fields,help:web_approval.field_web_approval_commit_wizard__node_ids
+msgid "Structure: [node_id, node_id, ...]"
+msgstr "结构：[node_id, node_id, ...]"
+
+#. module: web_approval
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_log__action__commit
+#: model_terms:ir.ui.view,arch_db:web_approval.view_batch_commit_wizard_form
+#: model_terms:ir.ui.view,arch_db:web_approval.view_web_approval_commit_wizard_form
+msgid "Submit"
+msgstr "提交"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/models/base.py:0
+msgid "Submit Approval"
+msgstr "提交审批"
+
+#. module: web_approval
+#: model:ir.model,name:web_approval.model_web_approval_commit_wizard
+msgid "Submit Approval Wizard"
+msgstr "提交审批向导"
+
+#. module: web_approval
+#: model:ir.model,name:web_approval.model_web_approval_commit_wizard_line
+msgid "Submit Approval Wizard Line"
+msgstr "提交审批向导明细"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/wizard/batch_approval_wizard.py:0
+#: code:addons/web_approval/wizard/batch_commit_wizard.py:0
+msgid "Success: %(success)d, Skipped: %(skipped)d."
+msgstr "成功：%(success)d，跳过：%(skipped)d。"
+
+#. module: web_approval
+#: model_terms:ir.ui.view,arch_db:web_approval.view_web_approval_flow_form
+msgid "Supplement Field Translations"
+msgstr "补充字段翻译"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_link__target_node_id
+msgid "Target Node"
+msgstr "目标节点"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_link__target_port
+msgid "Target Port"
+msgstr "目标连接桩"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/wizard/commit_wizard.py:0
+msgid "The current approval instance does not match the selected flow. Please close the wizard and submit again."
+msgstr "当前审批实例与所选流程不一致，请关闭向导后重新提交。"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/wizard/commit_wizard.py:0
+msgid "The current user has no linked employee."
+msgstr "当前用户没有关联的员工。"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/wizard/commit_wizard.py:0
+msgid "The department of the current user's employee has no manager."
+msgstr "当前用户关联员工所在部门没有设置经理。"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/wizard/approval_wizard.py:0
+msgid "The document is already %(state)s; approval is not allowed."
+msgstr "该单据已%(state)s，不能再审批。"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/wizard/commit_wizard.py:0
+msgid "The employee linked to the current user has no department."
+msgstr "当前用户关联的员工没有设置部门。"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/flow_form_view.js:0
+msgid "The flow has been saved and activated and can be used for approvals."
+msgstr "流程已保存并启用，可继续用于审批。"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/flow_form_view.js:0
+msgid "The flow has not been saved yet. Choose the approval model, enter a name, click Save, and then click \"Flow Diagram\"."
+msgstr "流程还没有保存。请先选择审批模型并填写名称，点保存，然后再点「流程图」。"
+
+#. module: web_approval
+#: model:ir.model.fields,help:web_approval.field_web_approval_proxy_record__employee_id
+msgid "The person who initiated the proxy"
+msgstr "发起代理的人"
+
+#. module: web_approval
+#: model:ir.model.fields,help:web_approval.field_web_approval_node__out_count
+#: model:ir.model.fields,help:web_approval.field_web_approval_step__out_count
+msgid "The specified number of approvers must approve before transitioning out of this node"
+msgstr "达到指定审批人数通过后才能迁出该节点"
+
+#. module: web_approval
+#: model:ir.model.fields,help:web_approval.field_web_approval_node__in_count
+msgid "The specified number of predecessor nodes must pass before transitioning into this node"
+msgstr "达到指定数量的前置节点通过后才能迁入该节点"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/wizard/commit_wizard.py:0
+msgid "This document already has an approval in progress. Please do not submit again."
+msgstr "该单据已有进行中的审批，请勿重复提交。"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/flow_form_view.js:0
+msgid "This flow still has unfinished approvals and cannot be edited yet. Please complete them first."
+msgstr "该流程还有未完成的审批，暂时不能修改。请先处理完这些审批。"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_batch_wizard__need_count
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_commit_batch_wizard_line__state__commit
+msgid "To Submit"
+msgstr "待提交"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/list/approval_status_tooltip/approval_status_list_field.js:0
+#: model:ir.model.fields.selection,name:web_approval.selection__res_partner__x_approval_state__draft
+msgid "To be submitted"
+msgstr "待提交"
+
+#. module: web_approval
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_approval_wizard__action__turn_to
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_log__action__turn_to
+msgid "Transfer"
+msgstr "转签"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_log__turn_employee_id
+msgid "Transfer Approver"
+msgstr "转签审批人"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_approval_wizard__turn_employee_id
+msgid "Transfer To"
+msgstr "转签给"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/xml/flow_diagram_info.xml:0
+msgid "Transition Settings"
+msgstr "流转设置"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_approvaled__tree_view_id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit__tree_view_id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_monitor__tree_view_id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_wait__tree_view_id
+msgid "Tree View"
+msgstr "列表视图"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/wizard/commit_wizard.py:0
+msgid "Unable to create approval instance."
+msgstr "无法创建审批实例。"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/form/approval_method/approval_method_field.js:0
+msgid "Unarchive"
+msgstr "取消归档"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/js/form/approval_method/approval_method_field.js:0
+msgid "Unlock"
+msgstr "解锁"
+
+#. module: web_approval
+#: model:ir.model.fields,help:web_approval.field_web_approval_node__service_out_action
+msgid "Used by service nodes, model method or domain format string"
+msgstr "服务节点使用，模型方法名或 Domain 格式字符串"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/wizard/approval_wizard.py:0
+msgid "User %(name)s is already among approvers on this step!"
+msgstr "用户 %(name)s 已是本步骤的审批人！"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/wizard/approval_wizard.py:0
+msgid "User %(name)s is already among approvers!"
+msgstr "用户 %(name)s 已是审批人！"
+
+#. module: web_approval
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_node__ttype__step
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_node__ttype_copy__step
+msgid "User Node"
+msgstr "用户节点"
+
+#. module: web_approval
+#: model:ir.model.fields.selection,name:web_approval.selection__web_approval_proxy__state__valid
+msgid "Valid"
+msgstr "有效"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_flow__version
+msgid "Version"
+msgstr "版本号"
+
+#. module: web_approval
+#: model_terms:ir.ui.view,arch_db:web_approval.view_web_approval_approvaled_kanban
+#: model_terms:ir.ui.view,arch_db:web_approval.view_web_approval_commit_kanban
+msgid "View"
+msgstr "查看"
+
+#. module: web_approval
+#: model:ir.model.fields,help:web_approval.field_web_approval_node__form_view_id
+msgid "View loaded in the approval popup"
+msgstr "审批弹窗中加载的视图"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/xml/flow_control_panel.xml:0
+msgid "View mode. Click a node or link to see its settings. To change approvers, conditions or transitions, click \"Start Editing\"; when finished, click \"Save and Activate\" so the flow can be used for approvals again."
+msgstr "当前为查看模式。点击节点或连线可查看设置；要修改审批人、条件或流转，请点「开始修改」，改完后点「保存并启用」，流程即可继续用于审批。"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/xml/flow_diagram_info.xml:0
+msgid "View mode. To change node settings, click \"Start Editing\" above, click \"Save Node\" after editing, then click \"Save and Activate\"."
+msgstr "当前为查看模式。要修改节点设置，请先点上方「开始修改」，修改后点「保存节点」，再点「保存并启用」。"
+
+#. module: web_approval
+#. odoo-javascript
+#: code:addons/web_approval/static/src/xml/flow_diagram_info.xml:0
+msgid "View mode. To change the transition condition, click \"Start Editing\" above, click \"Save Link\" after editing, then click \"Save and Activate\"."
+msgstr "当前为查看模式。要修改流转条件，请先点上方「开始修改」，修改后点「保存连接」，再点「保存并启用」。"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/models/approval_instance.py:0
+#: code:addons/web_approval/models/base.py:0
+msgid "Waiting for %(employees)s to approve"
+msgstr "等待 %(employees)s 审批"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/models/approval_instance.py:0
+msgid "Waiting for %(user)s to submit approval"
+msgstr "等待 %(user)s 提交审批"
+
+#. module: web_approval
+#: model:ir.module.module,shortdesc:base.module_web_approval
+msgid "Web Approval"
+msgstr "Web Approval"
+
+#. module: web_approval
+#: model:ir.model.fields,help:web_approval.field_web_approval_log__turn_employee_id
+msgid "When action is Transfer, select the transfer approver"
+msgstr "动作为转签时，选择转签审批人"
+
+#. module: web_approval
+#: model:ir.model.fields,help:web_approval.field_web_approval_approval_wizard__allow_turn_to
+#: model:ir.model.fields,help:web_approval.field_web_approval_node__allow_turn_to
+msgid "When approving, the approver can transfer approval authority to another person"
+msgstr "审批时，审批人可将审批权限转给其他人"
+
+#. module: web_approval
+#: model:ir.model.fields,help:web_approval.field_web_approval_commit_wizard_line__allow_custom_employee
+#: model:ir.model.fields,help:web_approval.field_web_approval_node__allow_custom_employee
+#: model:ir.model.fields,help:web_approval.field_web_approval_step__allow_custom_employee
+msgid "When submitting for approval, allow the submitter to choose which people participate in the approval"
+msgstr "提交审批时，允许提交人选择参与审批的人员"
+
+#. module: web_approval
+#: model:ir.model.fields,help:web_approval.field_web_approval_node__mail_notify_on_enter
+msgid "When this user node becomes active, send an approval invitation email to the approvers of this node."
+msgstr "该用户节点激活时，给该节点的审批人发送审批邀请邮件。"
+
+#. module: web_approval
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_batch_wizard_line__wizard_id
+#: model:ir.model.fields,field_description:web_approval.field_web_approval_commit_wizard_line__wizard_id
+msgid "Wizard"
+msgstr "向导"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/models/approval_instance.py:0
+msgid "You have a document waiting for your approval."
+msgstr "您有一张单据等待审批。"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/wizard/approval_wizard.py:0
+msgid "You have already approved. Please do not approve again."
+msgstr "您已经审批过，请勿重复审批。"
+
+#. module: web_approval
+#: model:ir.model.fields,help:web_approval.field_web_approval_node__out_condition
+#: model:ir.model.fields,help:web_approval.field_web_approval_step__out_condition
+msgid "all: All approvers of this node must approve before transitioning out; some: The specified number of approvers must approve before transitioning out"
+msgstr "all：该节点所有审批人通过后才能迁出；some：达到指定审批人数通过后才能迁出"
+
+#. module: web_approval
+#: model:ir.model.fields,help:web_approval.field_web_approval_node__in_condition
+msgid "all: All predecessor nodes must pass before transitioning into this node; some: The specified number of predecessor nodes must pass before transitioning into this node"
+msgstr "all：所有前置节点通过后才能迁入该节点；some：达到指定数量的前置节点通过后才能迁入"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/models/approval_instance.py:0
+msgid "has been approved / completed"
+msgstr "已审批 / 已完成"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/models/approval_instance.py:0
+msgid "has been cancelled"
+msgstr "已取消"
+
+#. module: web_approval
+#. odoo-python
+#: code:addons/web_approval/models/approval_instance.py:0
+msgid "has been rejected"
+msgstr "已驳回"
+
+#. module: web_approval
+#: model_terms:ir.ui.view,arch_db:web_approval.view_batch_approval_wizard_form
+msgid ""
+"record(s) need your approval\n"
+"                        ("
+msgstr ""
+"条记录需要您审批\n"
+"                        ("
+
+#. module: web_approval
+#: model_terms:ir.ui.view,arch_db:web_approval.view_batch_commit_wizard_form
+msgid ""
+"record(s) will be submitted\n"
+"                        ("
+msgstr ""
+"条记录将被提交\n"
+"                        ("
+
+#. module: web_approval
+#: model_terms:ir.ui.view,arch_db:web_approval.view_batch_approval_wizard_form
+#: model_terms:ir.ui.view,arch_db:web_approval.view_batch_commit_wizard_form
+msgid "will be skipped)."
+msgstr "条将被跳过）。"
