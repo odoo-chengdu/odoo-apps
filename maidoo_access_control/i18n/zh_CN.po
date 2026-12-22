@@ -1,0 +1,1002 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* maidoo_access_control
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0-20241111\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-05-14 03:47+0000\n"
+"PO-Revision-Date: 2025-05-14 11:55+0800\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Poedit 3.6\n"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/ztree_many2many/ztree_many2many.xml:0
+#: code:addons/maidoo_access_control/static/src/ztree_many2many/ztree_many2many.xml:0
+#, python-format
+msgid "1: Drag the submenu from the left box to the right to make it visible."
+msgstr "1：将子菜单从左侧框向右拖动，使其可见。"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/ztree_many2many/ztree_many2many.xml:0
+#: code:addons/maidoo_access_control/static/src/ztree_many2many/ztree_many2many.xml:0
+#, python-format
+msgid ""
+"2: To cancel the setting, please drag the right submenu to any position."
+msgstr "2：要取消设置，请将右侧子菜单拖动到任何位置。"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/ztree_many2many/ztree_many2many.xml:0
+#: code:addons/maidoo_access_control/static/src/ztree_many2many/ztree_many2many.xml:0
+#, python-format
+msgid ""
+"3: Left click on the sub menu in the box on the right to set subdivision "
+"permissions."
+msgstr "3：左键单击右侧框中的子菜单，设置细分权限。"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/ztree_many2many/ztree_many2many.xml:0
+#: code:addons/maidoo_access_control/static/src/ztree_many2many/ztree_many2many.xml:0
+#, python-format
+msgid ""
+"4: Enter keywords into the search box and press enter to search. The "
+"relevant menus will automatically expand. If the search box has no value, "
+"all menus will automatically expand."
+msgstr ""
+"4：在搜索框中输入关键字，然后按Enter键进行搜索。相关菜单将自动展开。如果搜索"
+"框没有值，所有菜单都将自动展开。"
+
+#. module: maidoo_access_control
+#: model:ir.ui.menu,name:maidoo_access_control.menu_app_menu
+msgid "APP menu configuration"
+msgstr "APP菜单配置"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/ztree_many2many/ztree_many2many.js:0
+#: code:addons/maidoo_access_control/static/src/ztree_many2many/ztree_many2many.js:0
+#, python-format
+msgid "Accepted file extensions"
+msgstr "接受的文件扩展名"
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_openerphk_authority__app_menu_ids
+msgid "App permission menu configuration"
+msgstr "App权限菜单配置"
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_openerphk_authority__app_authority_ids
+msgid "App sub permission group"
+msgstr "App子权限组"
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_res_users__has_allocate_authority
+msgid "Assign Role"
+msgstr "分配角色"
+
+#. module: maidoo_access_control
+#: model_terms:ir.ui.view,arch_db:maidoo_access_control.openerphk_res_users_authority_tree
+msgid "Assigning roles"
+msgstr "分配角色"
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_app_menu_authority__authority_id
+#: model:ir.model.fields,field_description:maidoo_access_control.field_sub_menu_authority__authority_id
+msgid "Authority"
+msgstr "权限"
+
+#. module: maidoo_access_control
+#: model:ir.model,name:maidoo_access_control.model_base
+msgid "Base"
+msgstr ""
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_app_menu__child_ids
+msgid "Child"
+msgstr ""
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_app_menu__create_uid
+#: model:ir.model.fields,field_description:maidoo_access_control.field_app_menu_authority__create_uid
+#: model:ir.model.fields,field_description:maidoo_access_control.field_import_authority_wizard__create_uid
+#: model:ir.model.fields,field_description:maidoo_access_control.field_openerphk_authority__create_uid
+#: model:ir.model.fields,field_description:maidoo_access_control.field_sub_menu_authority__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_app_menu__create_date
+#: model:ir.model.fields,field_description:maidoo_access_control.field_app_menu_authority__create_date
+#: model:ir.model.fields,field_description:maidoo_access_control.field_import_authority_wizard__create_date
+#: model:ir.model.fields,field_description:maidoo_access_control.field_openerphk_authority__create_date
+#: model:ir.model.fields,field_description:maidoo_access_control.field_sub_menu_authority__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: maidoo_access_control
+#: model_terms:ir.ui.view,arch_db:maidoo_access_control.openerphk_authority_view_form_null_data
+msgid "Currently, there are no permissions available"
+msgstr "当前没有可用权限"
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_app_menu__display_name
+#: model:ir.model.fields,field_description:maidoo_access_control.field_app_menu_authority__display_name
+#: model:ir.model.fields,field_description:maidoo_access_control.field_import_authority_wizard__display_name
+#: model:ir.model.fields,field_description:maidoo_access_control.field_openerphk_authority__display_name
+#: model:ir.model.fields,field_description:maidoo_access_control.field_sub_menu_authority__display_name
+msgid "Display Name"
+msgstr "名称"
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_openerphk_authority__user_ids
+msgid "Effective user"
+msgstr "有效用户"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/ztree_many2many/ztree_many2many.xml:0
+#: code:addons/maidoo_access_control/static/src/ztree_many2many/ztree_many2many.xml:0
+#, python-format
+msgid "Enter keywords and press enter to search menu"
+msgstr "输入关键字并按Enter进入搜索菜单"
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_import_authority_wizard__file
+msgid "Excel File"
+msgstr "excel 文件"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/ztree_many2many/ztree_many2many.xml:0
+#: code:addons/maidoo_access_control/static/src/ztree_many2many/ztree_many2many.xml:0
+#, python-format
+msgid ""
+"Explanation: Please drag the menu with the arrow pointing to set permissions."
+msgstr "说明：请拖动菜单，箭头指向设置权限。"
+
+#. module: maidoo_access_control
+#: model_terms:ir.ui.view,arch_db:maidoo_access_control.openerphk_authority_view_form
+msgid "Export Template - Group"
+msgstr "导出模板-用户组"
+
+#. module: maidoo_access_control
+#: model_terms:ir.ui.view,arch_db:maidoo_access_control.openerphk_authority_view_form
+msgid "Export Template - User"
+msgstr "导出模板-用户"
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_import_authority_wizard__filename
+msgid "Filename"
+msgstr "文件名"
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_app_menu__id
+#: model:ir.model.fields,field_description:maidoo_access_control.field_app_menu_authority__id
+#: model:ir.model.fields,field_description:maidoo_access_control.field_import_authority_wizard__id
+#: model:ir.model.fields,field_description:maidoo_access_control.field_openerphk_authority__id
+#: model:ir.model.fields,field_description:maidoo_access_control.field_sub_menu_authority__id
+msgid "ID"
+msgstr "id"
+
+#. module: maidoo_access_control
+#: model_terms:ir.ui.view,arch_db:maidoo_access_control.openerphk_authority_view_form
+msgid "Import Group"
+msgstr "导入用户组"
+
+#. module: maidoo_access_control
+#: model_terms:ir.ui.view,arch_db:maidoo_access_control.openerphk_authority_view_form
+msgid "Import users"
+msgstr "导入用户"
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_app_menu__write_uid
+#: model:ir.model.fields,field_description:maidoo_access_control.field_app_menu_authority__write_uid
+#: model:ir.model.fields,field_description:maidoo_access_control.field_import_authority_wizard__write_uid
+#: model:ir.model.fields,field_description:maidoo_access_control.field_openerphk_authority__write_uid
+#: model:ir.model.fields,field_description:maidoo_access_control.field_sub_menu_authority__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_app_menu__write_date
+#: model:ir.model.fields,field_description:maidoo_access_control.field_app_menu_authority__write_date
+#: model:ir.model.fields,field_description:maidoo_access_control.field_import_authority_wizard__write_date
+#: model:ir.model.fields,field_description:maidoo_access_control.field_openerphk_authority__write_date
+#: model:ir.model.fields,field_description:maidoo_access_control.field_sub_menu_authority__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_app_menu_authority__menu_id
+#: model:ir.model.fields,field_description:maidoo_access_control.field_sub_menu_authority__menu_id
+msgid "Menu"
+msgstr "菜单"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/ztree_many2many/ztree_many2many.js:0
+#: code:addons/maidoo_access_control/static/src/ztree_many2many/ztree_many2many.js:0
+#, python-format
+msgid "Number of files"
+msgstr ""
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_app_menu__parent_id
+msgid "Parent"
+msgstr ""
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_openerphk_authority__name
+msgid "Role Name"
+msgstr "角色名称"
+
+
+#. module: maidoo_access_control
+#: model:ir.model,name:maidoo_access_control.model_openerphk_authority
+msgid "Role Management"
+msgstr "角色管理"
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_openerphk_authority__menu_ids
+msgid "Role menu configuration"
+msgstr "角色配置菜单"
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_openerphk_authority__sub_authority_ids
+msgid "Sub permission group"
+msgstr "子权限组"
+
+#. module: maidoo_access_control
+#: model:ir.ui.menu,name:maidoo_access_control.openerphk_system_setting_root
+msgid "System settings"
+msgstr "权限设置"
+
+#. module: maidoo_access_control
+#: model:ir.ui.menu,name:maidoo_access_control.menu_openerphk_authority
+msgid "Role Management"
+msgstr "角色管理"
+
+#. module: maidoo_access_control
+#: model:ir.model,name:maidoo_access_control.model_res_users
+msgid "User"
+msgstr "用户"
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_res_users__authority_ids
+#: model:ir.ui.menu,name:maidoo_access_control.menu_openerphk_res_users_authority
+msgid "User Permissions"
+msgstr "用户权限"
+
+#. module: maidoo_access_control
+#: model:ir.actions.act_window,name:maidoo_access_control.action_openerphk_res_users_authority_tree
+msgid "User permission list"
+msgstr "用户权限列表"
+
+#. module: maidoo_access_control
+#: model:ir.model,name:maidoo_access_control.model_ir_ui_view
+msgid "View"
+msgstr "视图"
+
+#. module: maidoo_access_control
+#: model:ir.actions.act_window,name:maidoo_access_control.app_menu_action
+msgid "app menu"
+msgstr "app 菜单"
+
+#. module: maidoo_access_control
+#: model:ir.model,name:maidoo_access_control.model_app_menu
+msgid "app.menu"
+msgstr ""
+
+#. module: maidoo_access_control
+#: model:ir.model,name:maidoo_access_control.model_app_menu_authority
+msgid "app.menu.authority"
+msgstr ""
+
+#. module: maidoo_access_control
+#: model_terms:ir.ui.view,arch_db:maidoo_access_control.import_authority_wizard_form
+msgid "cancel"
+msgstr "取消"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/ztree_many2many/ztree_many2many.xml:0
+#: code:addons/maidoo_access_control/static/src/ztree_many2many/ztree_many2many.xml:0
+#: model:ir.model.fields,field_description:maidoo_access_control.field_app_menu_authority__openerphk_create
+#: model:ir.model.fields,field_description:maidoo_access_control.field_sub_menu_authority__openerphk_create
+#, python-format
+msgid "create"
+msgstr "创建"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/ztree_many2many/ztree_many2many.xml:0
+#: code:addons/maidoo_access_control/static/src/ztree_many2many/ztree_many2many.xml:0
+#: model:ir.model.fields,field_description:maidoo_access_control.field_app_menu_authority__openerphk_delete
+#: model:ir.model.fields,field_description:maidoo_access_control.field_sub_menu_authority__openerphk_delete
+#, python-format
+msgid "delete"
+msgstr "删除"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/ztree_many2many/ztree_many2many.xml:0
+#: code:addons/maidoo_access_control/static/src/ztree_many2many/ztree_many2many.xml:0
+#: model:ir.model.fields,field_description:maidoo_access_control.field_app_menu_authority__openerphk_write
+#: model:ir.model.fields,field_description:maidoo_access_control.field_sub_menu_authority__openerphk_write
+#, python-format
+msgid "edit"
+msgstr "编辑"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/ztree_many2many/ztree_many2many.xml:0
+#: code:addons/maidoo_access_control/static/src/ztree_many2many/ztree_many2many.xml:0
+#: model:ir.model.fields,field_description:maidoo_access_control.field_app_menu_authority__openerphk_export
+#: model:ir.model.fields,field_description:maidoo_access_control.field_sub_menu_authority__openerphk_export
+#, python-format
+msgid "export"
+msgstr "导出"
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_res_users__sex
+msgid "gender"
+msgstr "性别"
+
+#. module: maidoo_access_control
+#: model_terms:ir.ui.view,arch_db:maidoo_access_control.import_authority_wizard_form
+msgid "import"
+msgstr "导入"
+
+#. module: maidoo_access_control
+#: model:ir.model,name:maidoo_access_control.model_import_authority_wizard
+msgid "import wizard"
+msgstr "导入向导"
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_app_menu__name
+msgid "menu name"
+msgstr "菜单名称"
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_res_users__usr_name
+msgid "name"
+msgstr "名称"
+
+#. module: maidoo_access_control
+#: model_terms:ir.ui.view,arch_db:maidoo_access_control.app_menu_view_tree
+msgid "parent node"
+msgstr "父节点"
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_import_authority_wizard__authority_id
+msgid "permission"
+msgstr "权限"
+
+#. module: maidoo_access_control
+#: model:ir.actions.act_window,name:maidoo_access_control.openerphk_authority_action
+msgid "Role Management"
+msgstr "角色管理"
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_res_users__user_state
+msgid "state"
+msgstr "状态"
+
+#. module: maidoo_access_control
+#: model:ir.model,name:maidoo_access_control.model_sub_menu_authority
+msgid "sub.menu.authority"
+msgstr ""
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/ztree_many2many/ztree_many2many.xml:0
+#: code:addons/maidoo_access_control/static/src/ztree_many2many/ztree_many2many.xml:0
+#, python-format
+msgid "tempAuth.authority_data.openerphk_create"
+msgstr ""
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/ztree_many2many/ztree_many2many.xml:0
+#: code:addons/maidoo_access_control/static/src/ztree_many2many/ztree_many2many.xml:0
+#, python-format
+msgid "tempAuth.authority_data.openerphk_delete"
+msgstr ""
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/ztree_many2many/ztree_many2many.xml:0
+#: code:addons/maidoo_access_control/static/src/ztree_many2many/ztree_many2many.xml:0
+#, python-format
+msgid "tempAuth.authority_data.openerphk_export"
+msgstr ""
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/ztree_many2many/ztree_many2many.xml:0
+#: code:addons/maidoo_access_control/static/src/ztree_many2many/ztree_many2many.xml:0
+#, python-format
+msgid "tempAuth.authority_data.openerphk_write"
+msgstr ""
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_res_users__work_phone
+msgid "work phone"
+msgstr "电话"
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_res_users__work_address
+msgid "workplace"
+msgstr "工作地址"
+
+#. module: maidoo_access_control
+#: model:ir.ui.menu,name:maidoo_access_control.menu_openerphk_authority
+msgid "权限配置"
+msgstr ""
+
+#. module: maidoo_access_control
+#: model:ir.model.fields.selection,name:maidoo_access_control.selection__res_users__user_state__normal
+msgid "normal"
+msgstr "正常"
+
+#. module: maidoo_access_control
+#: model:ir.model.fields.selection,name:maidoo_access_control.selection__res_users__user_state__disabled
+msgid "disabled"
+msgstr "禁用"
+
+#. module: maidoo_access_control
+#: model:ir.actions.client,name:maidoo_access_control.action_openerphk_authority_role_menu
+#: model:ir.ui.menu,name:maidoo_access_control.menu_openerphk_authority_role_menu
+msgid "Role Menu Permissions"
+msgstr "角色菜单权限"
+
+#. module: maidoo_access_control
+#: model:ir.model,name:maidoo_access_control.model_model_menu_authority
+msgid "Model level permission by role"
+msgstr "按角色的模型级权限"
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_model_menu_authority__model_name
+msgid "Model Name"
+msgstr "模型名称"
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_model_menu_authority__authority_id
+msgid "Authority"
+msgstr "权限"
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_model_menu_authority__openerphk_write
+msgid "edit"
+msgstr "编辑"
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_model_menu_authority__openerphk_create
+msgid "create"
+msgstr "创建"
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_model_menu_authority__openerphk_delete
+msgid "delete"
+msgstr "删除"
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_model_menu_authority__openerphk_export
+msgid "export"
+msgstr "导出"
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_model_menu_authority__openerphk_button_keys
+#: model:ir.model.fields,field_description:maidoo_access_control.field_sub_menu_authority__openerphk_button_keys
+msgid "button keys"
+msgstr "按钮权限键"
+
+#. module: maidoo_access_control
+#: model:ir.ui.menu,name:maidoo_access_control.menu_openerphk_res_users_authority
+msgid "User Roles"
+msgstr "用户角色"
+
+#. module: maidoo_access_control
+#: model:ir.model,name:maidoo_access_control.model_model_field_authority
+msgid "Model field permission by role"
+msgstr "按角色的模型字段权限"
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_model_field_authority__openerphk_field_names
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_role_menu/authority_role_menu_action.xml:0
+msgid "Field Permissions"
+msgstr "字段权限"
+
+#. module: maidoo_access_control
+#. odoo-python
+#: code:addons/maidoo_access_control/models/openerphk_authority.py:0
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_role_menu/authority_role_menu_action.js:0
+msgid "Please enter a role name."
+msgstr "请填写角色名称。"
+
+#. module: maidoo_access_control
+#. odoo-python
+#: code:addons/maidoo_access_control/models/openerphk_authority.py:0
+msgid "Parent role does not exist."
+msgstr "上级角色不存在。"
+
+#. module: maidoo_access_control
+#. odoo-python
+#: code:addons/maidoo_access_control/models/openerphk_authority.py:0
+msgid "Role does not exist."
+msgstr "角色不存在。"
+
+#. module: maidoo_access_control
+#. odoo-python
+#: code:addons/maidoo_access_control/models/openerphk_authority.py:0
+msgid "Parent role cannot be itself."
+msgstr "上级角色不能是自己。"
+
+#. module: maidoo_access_control
+#. odoo-python
+#: code:addons/maidoo_access_control/models/openerphk_authority.py:0
+msgid "Parent role cannot be a child of the current role."
+msgstr "上级角色不能设置为当前角色的下级。"
+
+#. module: maidoo_access_control
+#. odoo-python
+#: code:addons/maidoo_access_control/models/openerphk_authority.py:0
+msgid "Please select a model."
+msgstr "请选择模型。"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_role_menu/authority_role_menu_action.xml:0
+msgid "All Roles"
+msgstr "全部角色"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_role_menu/authority_role_menu_action.xml:0
+msgid "New Role"
+msgstr "新建角色"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_role_menu/authority_role_menu_action.xml:0
+msgid "Menu Permissions"
+msgstr "菜单权限"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_role_menu/authority_role_menu_action.xml:0
+msgid "Add child role"
+msgstr "新增子角色"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_role_menu/authority_role_menu_action.xml:0
+msgid "Manage users"
+msgstr "管理人员"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_role_menu/authority_role_menu_action.xml:0
+msgid "Delete role"
+msgstr "删除角色"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_role_menu/authority_role_menu_action.xml:0
+msgid "Enter child role name, press Enter to save"
+msgstr "输入子角色名称，回车保存"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_role_menu/authority_role_menu_action.xml:0
+msgid "Enter role name, press Enter to save"
+msgstr "输入角色名称，回车保存"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_role_menu/authority_role_menu_action.xml:0
+msgid "Save"
+msgstr "保存"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_role_menu/authority_role_menu_action.js:0
+#: code:addons/maidoo_access_control/static/src/authority_role_menu/authority_role_menu_action.xml:0
+msgid "Cancel"
+msgstr "取消"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_role_menu/authority_role_menu_action.xml:0
+msgid "No roles yet. Click \"New Role\" on the left, or create one in Role Management."
+msgstr "暂无角色。请点击左侧「新建角色」，或到「角色管理」中创建。"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_role_menu/authority_role_menu_action.js:0
+msgid "Delete Role"
+msgstr "删除角色"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_role_menu/authority_role_menu_action.js:0
+msgid "Delete role \"%s\"?"
+msgstr "确认删除角色「%s」吗？"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_role_menu/authority_role_menu_action.js:0
+msgid "Delete"
+msgstr "删除"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.xml:0
+msgid "Filter models"
+msgstr "筛选模型"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.xml:0
+msgid "Filter model name or technical name…"
+msgstr "筛选模型名称或技术名…"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.xml:0
+msgid "Search Models"
+msgstr "搜索模型"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.xml:0
+msgid "Only configured fields are overridden; others keep native Odoo permissions (click again to clear)."
+msgstr "只对已设置的字段生效；未设置的字段完全走系统原生权限（再点一次可清除为原生）。"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.js:0
+msgid "%(count)s field(s) configured"
+msgstr "已配置 %(count)s 个字段"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.xml:0
+msgid "Loading models…"
+msgstr "加载模型…"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.xml:0
+msgid "No matching models"
+msgstr "无匹配模型"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.xml:0
+msgid "Filter field label or technical name…"
+msgstr "筛选字段标签或技术名…"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.xml:0
+msgid "All Read"
+msgstr "全部读取"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.xml:0
+msgid "All Edit"
+msgstr "全部编辑"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.xml:0
+msgid "All Required"
+msgstr "全部必填"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.xml:0
+msgid "All Hide"
+msgstr "全部隐藏"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.xml:0
+msgid "Clear All"
+msgstr "全部清除"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.xml:0
+msgid "Select a model on the left"
+msgstr "请选择左侧模型"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.xml:0
+msgid "Loading fields…"
+msgstr "加载字段…"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.xml:0
+msgid "No matching fields"
+msgstr "无匹配字段"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.xml:0
+msgid "Field"
+msgstr "字段"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.xml:0
+msgid "Technical Name"
+msgstr "技术名"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.xml:0
+msgid "Type"
+msgstr "类型"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.xml:0
+msgid "Read"
+msgstr "读取"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.xml:0
+msgid "Edit"
+msgstr "编辑"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.xml:0
+msgid "Required"
+msgstr "必填"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.xml:0
+msgid "Hide"
+msgstr "隐藏"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.js:0
+msgid "Current list set to Read."
+msgstr "已将当前列表设为读取。"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.js:0
+msgid "Current list set to Edit."
+msgstr "已将当前列表设为编辑。"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.js:0
+msgid "Current list set to Required."
+msgstr "已将当前列表设为必填。"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.js:0
+msgid "Current list set to Hide."
+msgstr "已将当前列表设为隐藏。"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.js:0
+msgid "Cleared current list (unconfigured fields keep native permissions)."
+msgstr "已清除当前列表配置（未配置字段走原生）。"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.xml:0
+msgid "Enable a field to override native permissions. Edit / Required / Hide can be combined; Hide and Required cannot both be checked. Unenabled fields keep native Odoo permissions."
+msgstr "勾选「启用」后才覆盖原生权限。编辑 / 必填 / 隐藏可多选；隐藏与必填不能同时勾选。未启用字段走系统原生权限。"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.xml:0
+msgid "Enable All"
+msgstr "全部启用"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.xml:0
+msgid "Enabled"
+msgstr "是否启用"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.js:0
+msgid "Enabled fields in the current list."
+msgstr "已启用当前列表中的字段。"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.js:0
+msgid "Set Edit on the current list."
+msgstr "已将当前列表设为编辑。"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.js:0
+msgid "Set Required on the current list."
+msgstr "已将当前列表设为必填。"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.js:0
+msgid "Set Hide on the current list."
+msgstr "已将当前列表设为隐藏。"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.xml:0
+msgid "Show Configured Only"
+msgstr "一键查询已设置"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_field_permission_panel.xml:0
+msgid "Show All Fields"
+msgstr "显示全部字段"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_role_menu/authority_role_menu_action.xml:0
+msgid "Record Permissions"
+msgstr "记录权限"
+
+#. module: maidoo_access_control
+#: model:ir.model,name:maidoo_access_control.model_model_record_authority
+msgid "Model record permission by role"
+msgstr "按角色的模型记录权限"
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_model_record_authority__domain
+msgid "Record Domain"
+msgstr "记录域"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_record_permission_panel.xml:0
+msgid "No domain configured = native Odoo record rules. After saving a domain, this role only sees matching records (multiple roles are combined with OR)."
+msgstr "未配置记录域 = 走系统原生记录规则。保存记录域后，该角色只能看到匹配记录（多角色取并集）。"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_record_permission_panel.xml:0
+msgid "Configured"
+msgstr "已配置"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_record_permission_panel.xml:0
+msgid "Native"
+msgstr "原生"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_record_permission_panel.xml:0
+msgid "Loading domain…"
+msgstr "加载记录域…"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_record_permission_panel.xml:0
+msgid "Save Domain"
+msgstr "保存记录域"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_record_permission_panel.xml:0
+msgid "Clear (Native)"
+msgstr "清除（原生）"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_record_permission_panel.xml:0
+msgid "Current user (uid)"
+msgstr "当前用户 (uid)"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_record_permission_panel.xml:0
+msgid "My data (create_uid)"
+msgstr "我的数据 (create_uid)"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_record_permission_panel.js:0
+msgid "Invalid domain."
+msgstr "无效的记录域。"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_record_permission_panel.js:0
+msgid "Record domain saved."
+msgstr "记录域已保存。"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_record_permission_panel.js:0
+msgid "Cleared; native record permissions restored."
+msgstr "已清除，已恢复原生记录权限。"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_record_permission_panel.js:0
+msgid "Save failed."
+msgstr "保存失败。"
+
+#. module: maidoo_access_control
+#. odoo-python
+#: code:addons/maidoo_access_control/models/openerphk_authority.py:0
+msgid "You are not allowed to access these records according to role record permissions."
+msgstr "根据角色记录权限，您无权访问这些记录。"
+
+#. module: maidoo_access_control
+#: model:ir.model.fields,field_description:maidoo_access_control.field_model_record_authority__enabled
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_record_permission_panel.xml:0
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_record_permission_panel.js:0
+msgid "Enabled"
+msgstr "是否启用"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_record_permission_panel.js:0
+msgid "Disabled (native)"
+msgstr "已关闭（原生）"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_record_permission_panel.xml:0
+msgid "Enable to apply the domain; when disabled, native Odoo record rules apply (domain is kept). Multiple roles are combined with OR."
+msgstr "勾选「是否启用」后记录域才生效；关闭后走原生规则（记录域保留）。多角色取并集。"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_record_permission_panel.js:0
+msgid "Record permission enabled."
+msgstr "已启用记录权限。"
+
+#. module: maidoo_access_control
+#. odoo-javascript
+#: code:addons/maidoo_access_control/static/src/authority_menu/authority_record_permission_panel.js:0
+msgid "Record permission disabled; native rules apply."
+msgstr "已关闭记录权限，走原生规则。"
+
+#. module: maidoo_access_control
+#. odoo-python
+#: code:addons/maidoo_access_control/models/openerphk_authority.py:0
+msgid "Administrator (admin) cannot be assigned to any role."
+msgstr "管理员（admin）不能加入任何角色。"
+
+#. module: maidoo_access_control
+#: code:addons/maidoo_access_control/models/openerphk_authority.py:0
+msgid "Sync complete"
+msgstr "同步完成"
