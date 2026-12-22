@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="web_approval.ApprovalMethodField">
+        <t t-if="this.props.readonly">
+            <span t-out="this.label" t-att-title="this.rawValue"/>
+        </t>
+        <t t-else="">
+            <span class="d-flex flex-column w-100">
+                <select class="o_input" t-att-id="this.props.id" t-on-change="this.onSelect">
+                    <option value="" t-att-selected="!this.selectValue">(Do not execute)</option>
+                    <option t-foreach="this.options" t-as="opt" t-key="opt.value" t-att-value="opt.value" t-att-selected="opt.value === this.selectValue" t-out="opt.label"/>
+                </select>
+            </span>
+        </t>
+    </t>
+</templates>
