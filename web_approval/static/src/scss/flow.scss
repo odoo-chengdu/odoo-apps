@@ -1,0 +1,151 @@
+$diagram-control-panel-color: $o-view-background-color !default;
+$diagram-node-color: $o-view-background-color !default;
+
+
+.o_flow_main {
+  //top: calc(-1 * (#{$o-statusbar-height} + #{map-get($spacers, 2)} * 2));
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  position: absolute;
+  background-color: $o-webclient-background-color;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  z-index: 1030;
+
+  .o_control_panel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: $diagram-control-panel-color;
+    border-bottom: 1px solid darken($diagram-control-panel-color, 20%);
+  }
+
+  .o_flow_container {
+    flex: 1;
+    display: flex;
+    overflow: hidden;
+
+    .o_diagram {
+      flex: 1;
+      overflow: auto;
+
+      .x6-widget-transform {
+        margin: -1px 0 0 -1px;
+        padding: 0;
+        border: 1px solid #239edd;
+      }
+
+      .x6-widget-transform > div {
+        border: 1px solid #239edd;
+      }
+
+      .x6-widget-transform > div:hover {
+        background-color: #3dafe4;
+      }
+
+      .x6-widget-transform-active-handle {
+        background-color: #3dafe4;
+      }
+
+      .x6-widget-transform-resize {
+        border-radius: 0;
+      }
+
+      .x6-widget-selection-inner {
+        border: 1px solid #239edd;
+      }
+
+      .x6-widget-selection-box {
+        opacity: 0;
+      }
+
+      // 新建按钮
+      .x6-cell-tool-button[data-tool-name='button']{
+        z-index: 1000;
+      }
+
+      .x6-cell-selected{
+
+      }
+
+    }
+
+    .o_diagram_node_link_detail {
+      flex: 0 0 24rem;
+      align-self: stretch;
+      min-height: 0;
+      max-height: 100%;
+      overflow: hidden;
+
+      border-left: 1px solid darken($diagram-node-color, 20%);
+      background-color: $diagram-node-color;
+
+      display: flex;
+      flex-direction: column;
+
+      > div {
+        flex: 1 1 auto;
+        min-height: 0;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+      }
+
+      .o_empty {
+        display: flex;
+        font-size: 16px;
+        font-weight: 600;
+        color: darken($diagram-node-color, 20%);
+
+      }
+
+      .o_title {
+        flex: 0 0 auto;
+        border-bottom: 1px solid darken($diagram-node-color, 20%);
+        text-align: center;
+        font-weight: 700;
+        font-size: 1.5rem;
+      }
+
+      .o_detail {
+        flex: 1 1 auto;
+        min-height: 0;
+        overflow-x: hidden;
+        overflow-y: auto;
+
+        > div {
+          &:first-child {
+            flex: 0 0 auto;
+          }
+
+          .o_fields {
+            margin-bottom: 0.75rem;
+
+            > div {
+              &:first-child {
+                font-weight: 600;
+              }
+              &:last-child{
+                display: block;
+
+                div.d-inline-flex{
+                  display: block !important;
+                }
+              }
+            }
+          }
+        }
+      }
+
+      .o_node_info_save {
+        flex: 0 0 auto;
+        background-color: $diagram-node-color;
+      }
+    }
+  }
+
+
+}
