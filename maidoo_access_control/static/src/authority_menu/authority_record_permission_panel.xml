@@ -1,0 +1,58 @@
+<templates xml:space="preserve">
+
+    <t t-name="maidoo_access_control.AuthorityRecordPermissionPanel">
+        <div class="o_openerphk_auth_field o_openerphk_field_perm o_openerphk_record_perm">
+            <div class="o_openerphk_auth_toolbar o_openerphk_field_toolbar">
+                <i class="fa fa-search o_openerphk_search_icon" t-att-title="this.labels.filterModels"/>
+                <input type="search" class="form-control form-control-sm o_openerphk_search_input" t-att-placeholder="this.labels.modelSearchPlaceholder" t-att-value="this.state.modelSearch" t-on-input="this.onModelSearchInput" t-on-keydown="this.onModelSearchKeydown"/>
+                <button type="button" class="btn btn-sm btn-outline-secondary" t-on-click="() =&gt; this.loadModels()" t-esc="this.labels.searchModels"/>
+            </div>
+            <div class="o_openerphk_field_hint text-muted mb-2">
+                <t t-esc="this.labels.recordHint"/>
+                <t t-if="this.state.selectedModel">
+                    — <t t-esc="this.statusLabel"/>
+                </t>
+            </div>
+            <div class="o_openerphk_field_body d-flex min-h-0 flex-grow-1 border rounded overflow-hidden">
+                <aside class="o_openerphk_field_models border-end overflow-auto">
+                    <div t-if="this.state.loadingModels" class="p-3 text-muted">
+                        <i class="fa fa-spinner fa-spin me-1"/><t t-esc="this.labels.loadingModels"/>
+                    </div>
+                    <t t-else="">
+                        <t t-if="!this.state.models.length">
+                            <div class="p-3 text-muted" t-esc="this.labels.noMatchingModels"/>
+                        </t>
+                        <t t-foreach="this.state.models" t-as="m" t-key="m.model">
+                            <div t-att-class="this.modelItemClass(m.model)" t-on-click="() =&gt; this.selectModel(m.model)">
+                                <div class="fw-semibold text-truncate" t-esc="m.name"/>
+                                <div class="small text-muted text-truncate" t-esc="m.model"/>
+                            </div>
+                        </t>
+                    </t>
+                </aside>
+                <section class="o_openerphk_field_fields flex-grow-1 d-flex flex-column min-w-0 p-3">
+                    <div t-if="!this.state.selectedModel" class="text-muted" t-esc="this.labels.selectModel"/>
+                    <div t-elif="this.state.loadingDomain" class="text-muted">
+                        <i class="fa fa-spinner fa-spin me-1"/><t t-esc="this.labels.loadingDomain"/>
+                    </div>
+                    <t t-else="">
+                        <div class="d-flex flex-wrap align-items-center gap-3 mb-3">
+                            <label class="d-flex align-items-center gap-2 mb-0">
+                                <input type="checkbox" class="form-check-input m-0" t-att-checked="this.state.enabled" t-att-disabled="this.props.readonly or this.state.saving" t-on-change="this.onToggleEnabled"/>
+                                <span class="fw-semibold" t-esc="this.labels.enabled"/>
+                            </label>
+                            <button type="button" class="btn btn-sm btn-primary" t-att-disabled="this.props.readonly or this.state.saving or !this.state.enabled" t-on-click="this.enableAndSave" t-esc="this.labels.saveDomain"/>
+                            <button type="button" class="btn btn-sm btn-outline-secondary" t-att-disabled="this.props.readonly or this.state.saving or !this.state.hasRecord" t-on-click="this.clearToNative" t-esc="this.labels.clearNative"/>
+                        </div>
+                        <div t-attf-class="d-flex flex-wrap gap-2 mb-2{{ this.domainSelectorReadonly ? ' opacity-50' : '' }}">
+                            <button type="button" class="btn btn-link btn-sm p-0" t-att-disabled="this.domainSelectorReadonly" t-on-click="this.insertCurrentUser" t-esc="this.labels.insertUid"/>
+                            <button type="button" class="btn btn-link btn-sm p-0" t-att-disabled="this.domainSelectorReadonly" t-on-click="this.insertMyData" t-esc="this.labels.insertMyData"/>
+                        </div>
+                        <DomainSelector resModel="this.state.selectedModel" domain="this.state.domain" readonly="this.domainSelectorReadonly" update.bind="this.onDomainUpdate"/>
+                    </t>
+                </section>
+            </div>
+        </div>
+    </t>
+
+</templates>

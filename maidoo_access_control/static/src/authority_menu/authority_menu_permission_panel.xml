@@ -1,0 +1,168 @@
+<templates xml:space="preserve">
+
+    <t t-name="maidoo_access_control.AuthorityMenuPermissionPanel">
+        <div class="o_openerphk_auth_field">
+            <div t-if="this.showHelpBlock" class="o_openerphk_auth_help">
+                <span class="o_openerphk_auth_help_title">Menu Permissions</span>
+                <span class="o_openerphk_auth_help_text">
+                    Same module (level 1) rows are merged vertically; each menu (level 2) is one row; level-3 permissions are checked in one cell. If a level-3 item has children, open Sub-permissions to check them in a tree.
+                </span>
+            </div>
+            <div class="o_openerphk_auth_toolbar">
+                <i class="fa fa-search o_openerphk_search_icon" title="Filter"/>
+                <input type="search" class="form-control form-control-sm o_openerphk_search_input" placeholder="Filter modules, menus or permissions…" t-att-value="this.state.search" t-on-input="this.onSearchInput"/>
+                <button type="button" class="btn btn-sm btn-outline-primary" t-att-disabled="this.props.readonly" t-on-click="() =&gt; this.onToggleAllMenus(true)">Check All</button>
+                <button type="button" class="btn btn-sm btn-outline-secondary" t-att-disabled="this.props.readonly" t-on-click="() =&gt; this.onToggleAllMenus(false)">Uncheck All</button>
+                <button type="button" class="btn btn-sm btn-outline-info" t-att-disabled="this.state.syncingAllButtons" title="Scan all model views and build the button permission catalog" t-on-click="this.onSyncAllModelButtons">
+                    <t t-if="this.state.syncingAllButtons">
+                        <i class="fa fa-spinner fa-spin me-1"/>Syncing…</t>
+                    <t t-else="">Sync Model Buttons</t>
+                </button>
+            </div>
+
+            <div class="o_openerphk_merge_wrap table-responsive">
+                <table class="table table-bordered table-sm mb-0 o_openerphk_merge_table">
+                    <thead>
+                        <tr>
+                            <th class="o_openerphk_th_merge o_openerphk_th_mod">Module</th>
+                            <th class="o_openerphk_th_merge o_openerphk_th_menu">Menu</th>
+                            <th class="o_openerphk_th_merge o_openerphk_th_perm">Permissions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <t t-foreach="this.mergedTableGroups" t-as="mod" t-key="mod.l1.id">
+                            <t t-foreach="mod.l2rows" t-as="l2row" t-key="mod.l1.id + '-' + l2row_index">
+                                <tr class="o_openerphk_merge_tr">
+                                    <td t-if="l2row_first" class="o_openerphk_td_merge o_openerphk_td_mod" t-att-rowspan="mod.rowSpan">
+                                        <div class="o_openerphk_mod_cell">
+                                            <div class="o_openerphk_auth_kanban_label mb-0 justify-content-center">
+                                                <input type="checkbox" class="form-check-input" t-att-checked="this.isMenuSelected(mod.l1.id)" t-att-disabled="this.props.readonly" t-on-change="(ev) =&gt; this.onToggleMenu(mod.l1.id, ev)"/>
+                                                <span class="o_openerphk_mod_name o_openerphk_name_clickable" t-esc="mod.l1.name" t-on-click="(ev) =&gt; this.onMenuNameClick(mod.l1, ev)"/>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="o_openerphk_td_merge o_openerphk_td_menu">
+                                        <t t-if="l2row.l2">
+                                            <div class="o_openerphk_auth_kanban_label mb-0">
+                                                <input type="checkbox" class="form-check-input" t-att-checked="this.isMenuSelected(l2row.l2.id)" t-att-disabled="this.props.readonly" t-on-change="(ev) =&gt; this.onToggleMenu(l2row.l2.id, ev)"/>
+                                                <span class="o_openerphk_auth_kanban_name o_openerphk_name_clickable" t-esc="l2row.l2.name" t-on-click="(ev) =&gt; this.onMenuNameClick(l2row.l2, ev)"/>
+                                            </div>
+                                        </t>
+                                        <t t-else="">
+                                            <span class="text-muted">—</span>
+                                        </t>
+                                    </td>
+                                    <td class="o_openerphk_td_merge o_openerphk_td_perm">
+                                        <div class="o_openerphk_perm_cell">
+                                            <t t-if="!l2row.l3items.length">
+                                                <span class="text-muted">—</span>
+                                            </t>
+                                            <t t-foreach="l2row.l3items" t-as="perm" t-key="perm.id">
+                                                <span class="o_openerphk_perm_item">
+                                                    <span class="o_openerphk_perm_label mb-0">
+                                                        <input type="checkbox" class="form-check-input" t-att-checked="this.isMenuSelected(perm.id)" t-att-disabled="this.props.readonly" t-on-change="(ev) =&gt; this.onToggleMenu(perm.id, ev)"/>
+                                                        <span class="o_openerphk_name_clickable" t-esc="perm.name" t-on-click="(ev) =&gt; this.onMenuNameClick(perm, ev)"/>
+                                                    </span>
+                                                    <t t-if="this.menuHasChildren(perm.id)">
+                                                        <button type="button" class="btn btn-sm o_openerphk_btn_subtree py-0 px-1" t-att-disabled="this.props.readonly" t-on-click="() =&gt; this.openDeepTree(perm)">Sub</button>
+                                                    </t>
+                                                </span>
+                                            </t>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </t>
+                        </t>
+                    </tbody>
+                </table>
+            </div>
+
+            <div t-if="this.state.subAuthMenuId and !this.props.readonly" class="o_openerphk_subperm_overlay" t-on-click="this.onSubAuthOverlayClick">
+                <div class="o_openerphk_subperm_dialog card" t-on-click="this.stopClickPropagation" t-key="this.state.subAuthRevision">
+                    <div class="card-header o_openerphk_subperm_head d-flex justify-content-between align-items-center">
+                        <span class="o_openerphk_subperm_title">Sub-permissions — <t t-esc="this.state.subAuth.name"/></span>
+                        <button type="button" class="btn-close" t-on-click="this.closeSubAuth" title="Close" aria-label="Close"/>
+                    </div>
+                    <div class="card-body o_openerphk_subperm_body">
+                        <div class="d-flex justify-content-end gap-2 mb-2">
+                            <button type="button" class="btn btn-sm btn-outline-primary" t-on-click="() =&gt; this.onToggleAllSubAuth(true)">Check All</button>
+                            <button type="button" class="btn btn-sm btn-outline-secondary" t-on-click="() =&gt; this.onToggleAllSubAuth(false)">Uncheck All</button>
+                        </div>
+                        <div class="row g-2 mb-3">
+                            <div class="col-6 col-md-3">
+                                <label class="custom-checkbox d-flex align-items-center gap-1" t-on-click="this.onSubToggleWriteClick">
+                                    <span t-att-class="this.state.subAuth.openerphk_write ? 'checkbox-custom checkbox-custom-clicked' : 'checkbox-custom'"/>Edit</label>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <label class="custom-checkbox d-flex align-items-center gap-1" t-on-click="this.onSubToggleCreateClick">
+                                    <span t-att-class="this.state.subAuth.openerphk_create ? 'checkbox-custom checkbox-custom-clicked' : 'checkbox-custom'"/>Create</label>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <label class="custom-checkbox d-flex align-items-center gap-1" t-on-click="this.onSubToggleDeleteClick">
+                                    <span t-att-class="this.state.subAuth.openerphk_delete ? 'checkbox-custom checkbox-custom-clicked' : 'checkbox-custom'"/>Delete</label>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <label class="custom-checkbox d-flex align-items-center gap-1" t-on-click="this.onSubToggleExportClick">
+                                    <span t-att-class="this.state.subAuth.openerphk_export ? 'checkbox-custom checkbox-custom-clicked' : 'checkbox-custom'"/>Export</label>
+                            </div>
+                        </div>
+                        <div class="o_openerphk_view_btn_block">
+                            <div class="o_openerphk_view_btn_head">
+                                <span class="o_openerphk_view_btn_title">Model view buttons</span>
+                                <span class="o_openerphk_view_btn_hint text-muted">Grouped by Print, Actions, List, Kanban, Form</span>
+                            </div>
+                            <div t-if="!this.state.subAuthButtons.length" class="text-muted o_openerphk_view_btn_empty">
+                                No buttons configured for this model view.
+                            </div>
+                            <div t-else="" class="o_openerphk_view_btn_board">
+                                <t t-foreach="this.subAuthButtonSections" t-as="sec" t-key="sec.id">
+                                    <section t-attf-class="o_openerphk_view_btn_section o_section_{{ sec.id }}">
+                                        <div class="o_openerphk_view_btn_section_head">
+                                            <span class="o_openerphk_view_btn_section_title" t-esc="sec.title"/>
+                                            <span t-if="sec.subtitle" class="o_openerphk_view_btn_section_sub" t-esc="sec.subtitle"/>
+                                        </div>
+                                        <div class="o_openerphk_view_btn_section_body">
+                                            <t t-foreach="sec.items" t-as="btn" t-key="sec.id + '_' + btn.permission_key">
+                                                <label class="o_openerphk_view_btn_chip">
+                                                    <input type="checkbox" class="form-check-input" t-att-checked="btn.checked" t-att-data-key="btn.permission_key" t-on-change="(ev) =&gt; this.onToggleSubButton(btn.permission_key, ev)"/>
+                                                    <span class="o_openerphk_view_btn_chip_label" t-esc="btn.label"/>
+                                                </label>
+                                            </t>
+                                        </div>
+                                    </section>
+                                </t>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer o_openerphk_subperm_foot">
+                        <button type="button" class="btn btn-primary" t-on-click="this.closeSubAuth">Close</button>
+                    </div>
+                </div>
+            </div>
+
+            <div t-if="this.state.deepTree.open" class="o_openerphk_deep_overlay" t-on-click="this.onDeepOverlayClick">
+                <div class="o_openerphk_deep_dialog card" t-on-click="this.stopClickPropagation">
+                    <div class="card-header o_openerphk_deep_head d-flex justify-content-between align-items-center">
+                        <span class="o_openerphk_deep_title" t-esc="this.state.deepTree.title"/>
+                        <button type="button" class="btn-close" t-on-click="this.closeDeepTree" aria-label="Close"/>
+                    </div>
+                    <div class="card-body o_openerphk_deep_body">
+                        <p class="o_openerphk_deep_hint">Deeper levels are shown as a tree. Check to grant access; leaves can open sub-permissions.</p>
+                        <t t-foreach="this.state.deepTree.rows" t-as="row" t-key="row.id">
+                            <div class="o_openerphk_deep_row d-flex align-items-center flex-wrap gap-1 py-1" t-att-style="this.deepRowPaddingStyle(row)">
+                                <div class="o_openerphk_auth_kanban_label mb-0 flex-grow-1 min-w-0">
+                                    <input type="checkbox" class="form-check-input" t-att-checked="this.isMenuSelected(row.id)" t-att-disabled="this.props.readonly" t-on-change="(ev) =&gt; this.onToggleMenu(row.id, ev)"/>
+                                    <span class="o_openerphk_auth_kanban_name o_openerphk_name_clickable" t-esc="row.name" t-on-click="(ev) =&gt; this.onDeepRowNameClick(row, ev)"/>
+                                </div>
+                            </div>
+                        </t>
+                    </div>
+                    <div class="card-footer o_openerphk_deep_foot">
+                        <button type="button" class="btn btn-primary" t-on-click="this.closeDeepTree">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </t>
+
+</templates>
