@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"/><title>Web Approval</title>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Arial,sans-serif;color:#4a4a4a;margin:0}
+.wrap{max-width:920px;margin:0 auto;padding:28px 18px 48px}
+h1{font-size:28px;font-weight:700;color:#2c2c2c;text-align:center}
+.sub{text-align:center;color:#888;margin-bottom:12px}
+.lang{text-align:center;margin-bottom:24px}
+.lang a{margin:0 8px;color:#714B67;text-decoration:none;font-weight:600}
+.card{border:1px solid #e9ecef;border-radius:8px;overflow:hidden;margin:18px 0}
+.card h2{margin:0;padding:12px 16px;background:#714B67;color:#fff;font-size:18px}
+.card .body{padding:16px 18px;line-height:1.6;font-size:15px}
+.shot{margin:18px 0;border:1px solid #e9ecef;border-radius:8px;overflow:hidden}
+.shot .cap{padding:10px 14px;border-bottom:1px solid #e9ecef;font-weight:600;background:#fafafa}
+.shot img{width:100%;display:block}
+ul,ol{padding-left:1.2em}
+li{margin:4px 0}
+.hr{border:0;border-top:1px dashed #ddd;margin:28px 0}
+</style></head><body><div class="wrap">
+<h1>Web Approval</h1>
+<p class="sub">For Odoo 19.0</p>
+<p class="lang"><a href="#en">English</a> · <a href="#zh">中文</a></p>
+<a id="en"></a>
+<div class="card"><h2>What it does</h2><div class="body">
+<p>Web Approval lets you attach a configurable approval workflow to almost any Odoo business document. Design the flow on a visual diagram, choose who must approve at each step, and handle submit, approve, reject, transfer, and cancel from the document form.</p>
+</div></div>
+<div class="card"><h2>How to use it</h2><div class="body">
+<ol>
+<li>Install the app. An <strong>Approval</strong> root menu appears.</li>
+<li>Open <strong>Configuration → Approval Model</strong> and register the business model with the form view that should show the approval bar.</li>
+<li>Open <strong>Configuration → Process Configuration</strong>, create a flow, design nodes and links, then confirm the flow.</li>
+<li>On a matching document, use <strong>Submit Approval</strong>. Approvers work from <strong>Pending Approval</strong> to approve or reject. Submitters can cancel while the flow is running.</li>
+</ol>
+</div></div>
+<div class="card"><h2>Good to know</h2><div class="body"><ul>
+<li>Supports multiple approvers, manager / department / job / people / field rules, transfer, proxy, and multi-stage flows.</li>
+<li>Depends on hr, web, and mail.</li>
+<li>Diagram editor uses AntV X6 (MIT).</li>
+<li>Paid app. Price is shown on the Odoo Apps page.</li>
+</ul></div></div>
+<div class="shot"><div class="cap">Process designer (diagram)</div><img src="img/screenshot-1.png" alt="Approval flow diagram"/></div>
+<div class="shot"><div class="cap">Pending approval list</div><img src="img/screenshot-2.png" alt="Pending approval list"/></div>
+<hr class="hr"/>
+<a id="zh"></a>
+<div class="card"><h2>功能说明</h2><div class="body">
+<p>Web Approval 可为几乎任意 Odoo 业务单据挂上可配置的审批流。用可视化流程图设计节点与连线，指定每步审批人，并在单据表单上完成提交、通过、驳回、转签与取消。</p>
+</div></div>
+<div class="card"><h2>使用方法</h2><div class="body">
+<ol>
+<li>安装后出现 <strong>审批</strong> 主菜单。</li>
+<li>打开 <strong>配置 → 审批模型</strong>，注册业务模型并指定嵌入审批栏的表单视图。</li>
+<li>打开 <strong>配置 → 流程配置</strong>，创建流程、设计节点与连线，然后确认。</li>
+<li>在单据上 <strong>提交审批</strong>；审批人在 <strong>待审批</strong> 中通过或驳回；提交人可取消进行中的流程。</li>
+</ol>
+</div></div>
+<div class="card"><h2>注意事项</h2><div class="body"><ul>
+<li>支持会签/或签，领导/岗位/指定人员/字段审批人，加签转签与代理，多阶段与公司/Domain 匹配。</li>
+<li>依赖 hr、web、mail。</li>
+<li>流程图使用 AntV X6（MIT）。</li>
+<li>付费应用，价格以应用市场页面为准。</li>
+</ul></div></div>
+<div class="card"><h2>Support / 支持</h2><div class="body">
+<p>Author: <strong>jqz@maidoo.plus</strong></p>
+<p>Website: <a href="https://www.openerp.hk">https://www.openerp.hk</a></p>
+</div></div>
+</div></body></html>
