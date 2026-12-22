@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="view_web_approval_flow_tree" model="ir.ui.view">
+            <field name="name">web.approval.flow.tree</field>
+            <field name="model">web.approval.flow</field>
+            <field name="arch" type="xml">
+                <list string="Process Configuration">
+                    <field name="name"/>
+                    <field name="model_id"/>
+                    <field name="version"/>
+                    <field name="is_disabled"/>
+                    <field name="state"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="view_web_approval_flow_form" model="ir.ui.view">
+            <field name="name">web.approval.flow.form</field>
+            <field name="model">web.approval.flow</field>
+            <field name="arch" type="xml">
+                <form string="Process Configuration" js_class="FlowFormView">
+                    <div class="flow"/>
+                    <header>
+                        <button name="action_confirm" type="object" string="Confirm" class="oe_highlight"
+                                invisible="state != 'draft'"
+                                confirm="Once confirmed, the approval process cannot be modified. Are you sure?"/>
+                        <button name="action_deprecated" type="object" string="Deprecate" confirm="Are you sure you want to deprecate?"
+                                invisible="state != 'using'"/>
+                        <button name="action_draft" type="object" string="Reset to Draft" confirm="Are you sure you want to reset to draft?"
+                                invisible="state != 'deprecated'"/>
+                        <button name="action_sync_approval_field_translations" type="object" string="Supplement Field Translations"/>
+                        <button name="action_disable" type="object" string="Disable" confirm="Are you sure you want to disable?"
+                                invisible="is_disabled == True"/>
+                        <button name="action_enable" type="object" string="Cancel Disabling" confirm="Are you sure you want to cancel disabling?"
+                                invisible="is_disabled == False"/>
+                        <field name="state" widget="statusbar" statusbar_visible="draft,using,deprecated"/>
+                        <field name="is_disabled" invisible="1"/>
+                    </header>
+                    <sheet>
+                        <div class="oe_button_box" name="button_box">
+                            <button class="oe_stat_button" type="custom" name="action_toggle_flow_diagram"
+                                    icon="fa-random">
+                                <div class="o_stat_info">
+                                    <span class="o_stat_text">Flow Diagram</span>
+                                </div>
+                            </button>
+                        </div>
+
+                        <group>
+                            <group>
+                                <field name="model_id" required="1" options="{'no_create': 1, 'no_open': 1}"
+                                       readonly="state in ['using', 'deprecated']"/>
+                                <field name="company_ids" widget="many2many_tags"
+                                       options="{'no_create': 1, 'no_open': 1}"
+                                       readonly="state in ['using', 'deprecated']"/>
+                                <field name="multi_stage_value" readonly="state in ['using', 'deprecated']"/>
+                                <field name="is_disabled" readonly="1"/>
+<!--                                <field name="commit_action" readonly="state in ['using', 'deprecated']"/>-->
+<!--                                <field name="cancel_action" readonly="state in ['using', 'deprecated']"/>-->
+<!--                                <field name="refuse_action" readonly="state in ['using', 'deprecated']"/>-->
+<!--                                <field name="done_action" readonly="state in ['using', 'deprecated']"/>-->
+
+                                <field name="id" invisible="1"/>
+                                <field name="model_name" invisible="1"/>
+                                <field name="active" invisible="1"/>
+                                <field name="multi_stage_approval" invisible="1"/>
+                            </group>
+                            <group>
+                                <field name="name" readonly="state in ['using', 'deprecated']"/>
+                                <field name="condition" widget="domain" options="{'model': 'model_name'}"
+                                       readonly="state in ['using', 'deprecated']"/>
+                                <field name="version" readonly="1" force_save="1"/>
+                            </group>
+                        </group>
+                        <group>
+                            <group>
+                                <field name="approval_can_run" readonly="state in ['using', 'deprecated']" required="1"/>
+                                <field name="approval_auto_run" readonly="state in ['using', 'deprecated']"/>
+                                <field name="approval_before_cnt_run" readonly="state in ['using', 'deprecated']"/>
+                                <field name="approval_cancel_auto_run" readonly="state in ['using', 'deprecated']"/>
+                                <field name="approval_after_cnt_run" readonly="state in ['using', 'deprecated']" />
+<!--                                <div style="color:red">-->
+<!--                                    提示：-->
+<!--                                        保存动作 web_save-->
+<!--                                </div>-->
+                            </group>
+                            <group>
+                                <field name="approval_cnt_run" readonly="state in ['using', 'deprecated']"/>
+                                <field name="approval_before_run" readonly="state in ['using', 'deprecated']"/>
+                                <field name="approval_refuse_auto_run" readonly="state in ['using', 'deprecated']"/>
+                                <field name="mail_notify_done" readonly="state in ['using', 'deprecated']"/>
+                                <field name="mail_notify_refuse" readonly="state in ['using', 'deprecated']"/>
+                                <field name="mail_notify_cancel" readonly="state in ['using', 'deprecated']"/>
+                            </group>
+                        </group>
+                        <notebook>
+                            <page string="Nodes">
+                                <field name="node_ids" readonly="state in ['using', 'deprecated']">
+                                    <list>
+                                        <field name="name"/>
+                                        <field name="ttype"/>
+                                        <field name="approval_type"/>
+                                        <field name="mail_notify_on_enter" optional="show"/>
+                                    </list>
+                                    <form>
+                                        <group>
+                                            <group>
+                                                <field name="name"/>
+                                                <field name="in_action"/>
+                                                <field name="service_out_action"/>
+                                            </group>
+                                            <group>
+                                                <field name="ttype_copy" required="1"/>
+                                                <field name="out_action"/>
+                                                <field name="ttype" invisible="0"/>
+                                                <field name="model_name" invisible="0"/>
+                                            </group>
+                                        </group>
+
+                                        <group>
+                                            <group>
+                                                <field name="allow_turn_to"/>
+                                                <field name="allow_custom_employee"/>
+                                                <field name="allow_increase"/>
+                                                <field name="mail_notify_on_enter"/>
+                                                <field name="in_condition"/>
+                                                <field name="in_count"/>
+                                            </group>
+                                            <group>
+                                                <field name="approval_type"/>
+                                                <field name="parent_level" invisible="approval_type != 'parent'"/>
+                                                <field name="job_id" options="{'no_create': 1, 'no_open': 1}"/>
+                                                <field name="employee_ids" widget="many2many_tags"
+                                                       options="{'no_create': 1, 'no_open': 1}"/>
+                                                <field name="field_ids" widget="many2many_tags"
+                                                       options="{'no_create': 1, 'no_open': 1}"
+                                                       domain="[('model', '=', model_name), ('ttype', 'in', ['many2one', 'many2many']), ('relation', '=', 'hr.employee')]"/>
+                                                <field name="out_condition"/>
+                                                <field name="out_count"/>
+                                                <field name="form_view_id"
+                                                       options="{'no_create': 1, 'no_open': 1}"
+                                                       domain="[('model', '=', model_name), ('type', '=', 'form')]"/>
+                                            </group>
+                                        </group>
+                                    </form>
+                                </field>
+                            </page>
+
+                            <page string="Node Transitions">
+                                <field name="link_ids" readonly="state in ['using', 'deprecated']">
+                                    <list>
+                                        <field name="source_node_id"/>
+                                        <field name="target_node_id"/>
+                                        <field name="condition"/>
+                                    </list>
+                                    <form>
+                                        <group>
+                                            <group>
+                                                <field name="source_node_id" options="{'no_create': 1, 'no_open': 1}"
+                                                       domain="[('flow_id', '=', parent.id)]"/>
+                                                <field name="model_id" invisible="1"/>
+                                                <field name="model_name" invisible="1"/>
+                                            </group>
+                                            <group>
+                                                <field name="target_node_id" options="{'no_create': 1, 'no_open': 1}"
+                                                       domain="[('flow_id', '=', parent.id)]"/>
+                                            </group>
+                                        </group>
+                                        <group>
+                                            <group>
+                                                <field name="condition" widget="domain"
+                                                       options="{'model': 'model_name', 'in_dialog': false}"/>
+                                            </group>
+                                            <group/>
+                                        </group>
+                                    </form>
+                                </field>
+                            </page>
+                        </notebook>
+                    </sheet>
+
+                </form>
+            </field>
+        </record>
+
+        <record id="view_web_approval_flow_search" model="ir.ui.view">
+            <field name="name">web.approval.flow.search</field>
+            <field name="model">web.approval.flow</field>
+            <field name="arch" type="xml">
+                <search string="Approval Flow Configuration">
+                    <field name="name"/>
+                    <field name="model_id"/>
+                </search>
+            </field>
+        </record>
+
+        <record id="action_web_approval_flow" model="ir.actions.act_window">
+            <field name="name">Process Configuration</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">web.approval.flow</field>
+            <field name="view_mode">list,form</field>
+            <field name="context">{'only_show_step': 1}</field>
+            <field name="help" type="html">
+                <p class="oe_view_nocontent_create">
+                </p>
+                <p>
+                </p>
+            </field>
+        </record>
+
+
+    </data>
+</odoo>

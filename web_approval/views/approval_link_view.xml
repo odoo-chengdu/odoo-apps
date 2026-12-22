@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+
+        <!--流程图专用-->
+        <record id="view_web_approval_link_form_diagram" model="ir.ui.view">
+            <field name="name">web.approval.link.form.diagram</field>
+            <field name="model">web.approval.link</field>
+            <field name="priority">1000</field>
+            <field name="arch" type="xml">
+                <form string="Flow Diagram Use">
+                    <sheet>
+                        <field name="id" invisible="1"/>
+                        <field name="condition" required="0"/>
+                    </sheet>
+
+                </form>
+            </field>
+        </record>
+
+
+    </data>
+</odoo>

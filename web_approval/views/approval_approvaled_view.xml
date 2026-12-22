@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="view_web_approval_approvaled_kanban" model="ir.ui.view">
+            <field name="name">web.approval.approvaled.kanban</field>
+            <field name="model">web.approval.approvaled</field>
+            <field name="arch" type="xml">
+                <kanban class="o_kanban_mobile" js_class="approval_wait_kanban">
+                    <field name="model_name"/>
+                    <field name="res_model"/>
+                    <field name="count"/>
+                    <field name="res_ids"/>
+                    <field name="tree_view_id"/>
+                    <field name="form_view_id"/>
+                    <templates>
+                        <t t-name="card">
+                            <div t-attf-class="oe_kanban_card">
+                                <div class="row">
+                                    <div class="col-6">
+                                        <strong><field name="model_name"/></strong>
+                                    </div>
+                                    <div class="col-6 text-end">
+                                        <span class="badge badge-pill"><t t-esc="record.count.value"/></span>
+                                    </div>
+                                </div>
+                                <div class="mt-4">
+                                    <button class="btn btn-primary btn_view_approval btn_view_all"
+                                            context="{'res_model': res_model, 'res_ids': res_ids, 'tree_view_id': tree_view_id, 'form_view_id': form_view_id, 'model_name': model_name}"
+                                            name="action_view_approval" type="object">View</button>
+                                </div>
+                            </div>
+                        </t>
+                    </templates>
+                </kanban>
+            </field>
+        </record>
+
+        <record id="action_web_approval_approvaled" model="ir.actions.act_window">
+            <field name="name">My Approved</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">web.approval.approvaled</field>
+            <field name="view_mode">kanban</field>
+            <field name="help" type="html">
+              <p class="oe_view_nocontent_create">
+                <!-- Add Text Here -->
+              </p><p>
+                <!-- More details about what a user can do with this object will be OK -->
+              </p>
+            </field>
+        </record>
+
+    </data>
+</odoo>

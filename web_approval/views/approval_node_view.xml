@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+
+        <!--流程图专用-->
+        <record id="view_web_approval_node_form_diagram" model="ir.ui.view">
+            <field name="name">web.approval.node.form.diagram</field>
+            <field name="model">web.approval.node</field>
+            <field name="priority">1000</field>
+            <field name="arch" type="xml">
+                <form string="Flow Diagram Use">
+                    <sheet>
+                        <!--公用字段-->
+                        <field name="id" invisible="1"/>
+                        <field name="name" required="1"/>
+                        <field name="ttype_copy" required="1"/>
+                        <field name="in_action"/>
+                        <field name="out_action"/>
+
+                        <!--用户节点-->
+
+                        <field name="allow_custom_employee"/>
+                        <field name="allow_turn_to"/>
+                        <field name="allow_increase"/>
+                        <field name="mail_notify_on_enter"/>
+                        <field name="approval_type" required="1"/>
+                        <field name="parent_level" invisible="approval_type != 'parent'"/>
+
+                        <field name="job_id" options="{'no_create': 1, 'no_open': 1}" required="1"/>
+                        <field name="employee_ids" widget="many2many_tags" options="{'no_create': 1, 'no_open': 1}" required="1"/>
+                        <field name="field_ids" widget="many2many_tags" options="{'no_create': 1, 'no_open': 1}"
+                               domain="[('model', '=', model_name), ('ttype', 'in', ['many2one', 'many2many']), ('relation', '=', 'hr.employee')]" required="1"/>
+                        <field name="out_condition" required="1"/>
+                        <field name="out_count" required="1"/>
+                        <field name="in_condition" required="1"/>
+                        <field name="in_count" required="1"/>
+                        <field name="form_view_id" options="{'no_create': 1, 'no_open': 1}"
+                               domain="[('model', '=', model_name), ('type', '=', 'form')]"/>
+                        <field name="model_name" readonly="1" invisible="1"/>
+
+                        <!--服务节点-->
+                        <field name="service_out_action" required="1"/>
+                    </sheet>
+
+                </form>
+            </field>
+        </record>
+
+
+    </data>
+</odoo>
