@@ -1,0 +1,7 @@
+<templates xml:space="preserve">
+
+    <t t-name="openerphk_authority.KanbanMenuMany2ManyField">
+        <AuthorityMenuPermissionPanel record="this.props.record" fieldName="this.props.name" x2ManyOperations="this.operations" readonly="this.props.readonly"/>
+    </t>
+
+</templates>
