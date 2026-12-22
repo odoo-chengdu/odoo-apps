@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+<t t-name="web_approval.ApprovalStatus" owl="1">
+    <div class="o_ApprovalStatus" t-ref="this.rootRef">
+        <div class="o_ApprovalStatus_container h-100 d-flex flex-column" t-if="this.state.expand">
+            <div class="instances flex-grow-0 flex-shrink-0 d-flex align-items-center p-4" t-if="this.props.approvalInstances.length > 1">
+                <div>Approval Flow:</div>
+                <div role="radiogroup" class="o_horizontal">
+                    <div class="form-check form-check-inline" t-foreach="this.props.approvalInstances" t-as="instance" t-key="instance.id">
+                      <input class="form-check-input o_radio_input" type="radio" name="instance"
+                             t-att-id="'instance_' + instance.id"
+                             t-att-value="instance.id"
+                             t-att-checked="instance.id === initInstanceId" t-on-click="this.instanceChanged"/>
+                      <label class="form-check-label o_form_label" t-att-for="'instance_' + instance.id"><t t-out="instance.name"/></label>
+                    </div>
+                </div>
+            </div>
+
+            <t t-set="approvalState" t-value="this.state.approvalState"/>
+            <div class="o_ApprovalStatus_state p-2 m-4" t-attf-class="{{approvalState.state}}" t-att-class="{
+                'fw-bolder': ['draft', 'done', 'cancel', 'refuse'].includes(approvalState.state),
+            }" t-out="approvalState.label"/>
+
+            <div class="o_notebook d-flex w-100 horizontal flex-column h-100 flex-grow-1 flex-shrink-1">
+                <div class="o_ApprovalStatus_header">
+                    <ul class="nav nav-tabs flex-row flex-nowrap">
+                        <li class="nav-item flex-nowrap cursor-pointer">
+                            <a class="nav-link"
+                               t-att-class="{'active': !this.state.tabIndex}"
+                               href="#" t-on-click.prevent="()=>this.state.tabIndex=0">Flow Diagram</a>
+                        </li>
+                        <li class="nav-item flex-nowrap cursor-pointer">
+                            <a class="nav-link"
+                               t-att-class="{'active': this.state.tabIndex}"
+                               href="#" t-on-click.prevent="()=>this.state.tabIndex=1">Approval Log</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="o_ApprovalStatus_content w-100 overflow-hidden flex-grow-1">
+                    <div class="w-100 h-100 overflow-x-hidden overflow-y-auto p-4">
+                        <ApprovalStatusLayers t-if="!this.state.tabIndex" layers="this.state.layers"/>
+                        <ApprovalStatusLogs t-if="this.state.tabIndex" logs="this.state.logs"/>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="o_ApprovalStatus_nav pt-2 pb-2" t-on-click="()=>this.toggleExpand()">
+            <span class="o_ApprovalStatus_nav_label">Approval Flow</span>
+            <i class="fa mt-1" t-att-class="{
+            'fa-angle-double-right': this.state.expand,
+            'fa-angle-double-left': !this.state.expand,
+            }"/>
+        </div>
+
+    </div>
+</t>
+
+</templates>
