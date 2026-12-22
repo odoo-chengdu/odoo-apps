@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="web_approval.ApprovalStatusLayers" owl="1">
+        <div class="o_ApprovalStatusLayers">
+            <ApprovalStatusLayer t-foreach="props.layers" t-as="layer" t-key="layer.id" layer="layer"/>
+        </div>
+    </t>
+
+    <t t-name="web_approval.ApprovalStatusLayer" owl="1">
+        <div class="o_ApprovalStatusLayer" t-attf-class="{{props.layer.state}}">
+
+            <div class="flex-row d-flex">
+                <div class="d-flex flex-column align-items-center justify-content-center symbol">
+                    <div class="cylinder top flex-grow-1"/>
+
+                    <div class="circle outer align-items-center justify-content-center d-flex flex-column">
+                        <div class="circle middle align-items-center justify-content-center d-flex flex-column">
+                            <div class="circle inside"/>
+                        </div>
+                    </div>
+
+                    <div class="cylinder bottom  flex-grow-1"/>
+                </div>
+
+                <div class="layer flex-grow-1 d-flex flex-column justify-content-center  mt-4 mb-4">
+                    <div class="bs-popover-right popover show" t-ref="popover">
+                        <div class="arrow" t-ref="arrow"/>
+                        <div class="popover-body d-flex flex-column">
+                            <div class="step pt-2 mb-2" t-foreach="props.layer.steps" t-as="step" t-key="step.id">
+                                <div class="item d-flex flex-nowrap">
+                                    <div>Approval Step:</div>
+                                    <div class="flex-grow-1" t-esc="step.name" t-attf-class="{{step.state}}"/>
+                                </div>
+                                <div class="item d-flex flex-nowrap" t-if="step.ttype === 'step'">
+                                    <div>Approver:</div>
+                                    <div class="flex-grow-1">
+                                        <span class="mr8" t-attf-class="#{employee.action ? employee.action : ''}"
+                                              t-esc="employee.name"
+                                              t-foreach="step.employees" t-as="employee" t-key="employee.id"/>
+                                    </div>
+                                </div>
+                                <div class="item d-flex flex-nowrap" t-if="step.active_date">
+                                    <div>Arrival Time:</div>
+                                    <div class="flex-grow-1" t-esc="formatDate(step.active_date)"/>
+                                </div>
+                                <div class="item d-flex flex-nowrap" t-if="step.pass_date">
+                                    <div>Completion Time:</div>
+                                    <div class="flex-grow-1" t-esc="formatDate(step.pass_date)"/>
+                                </div>
+                            </div>
+
+
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+    </t>
+</templates>

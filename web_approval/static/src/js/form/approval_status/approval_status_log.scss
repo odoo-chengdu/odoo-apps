@@ -1,0 +1,117 @@
+.o_ApprovalStatusLogs {
+  .o_ApprovalStatusLog {
+
+    &:last-child {
+      > div {
+        .symbol {
+          .cylinder {
+            background-color: transparent !important;
+          }
+        }
+      }
+    }
+
+    > div {
+      &.commit {
+        .symbol {
+          .cylinder {
+            background-color: $approval_log_action_commit;
+          }
+
+          .circle {
+            &.outer, &.inside {
+              background-color: $approval_log_action_commit;
+            }
+          }
+        }
+
+        .log {
+          .action {
+            color: $approval_log_action_commit;
+          }
+        }
+      }
+
+      &.accept {
+        .symbol {
+          .cylinder {
+            background-color: $approval_log_action_accept;
+          }
+
+          .circle {
+            &.outer, &.inside {
+              background-color: $approval_log_action_accept;
+            }
+          }
+        }
+
+        .log {
+          .action {
+            color: $approval_log_action_accept;
+          }
+        }
+      }
+
+      &.refuse {
+        .symbol {
+          .cylinder {
+            background-color: $approval_log_action_refuse;
+          }
+
+          .circle {
+            &.outer, &.inside {
+              background-color: $approval_log_action_refuse;
+            }
+          }
+        }
+
+        .log {
+          .action {
+            color: $approval_log_action_refuse;
+          }
+        }
+      }
+
+      .symbol {
+        flex-basis: 30px;
+        flex-shrink: 0;
+
+        .cylinder {
+          width: 4px;
+          background-color: #858585;
+          min-height: 30px;
+        }
+
+        .circle {
+          border-radius: 50%;
+
+          &.outer {
+            width: 12px;
+            height: 12px;
+            background-color: #858585;
+          }
+
+          &.middle {
+            width: 8px;
+            height: 8px;
+            background-color: #FFFFFF;
+          }
+
+          &.inside {
+            width: 4px;
+            height: 4px;
+            background-color: #858585;
+          }
+        }
+      }
+
+      .log {
+        > div {
+          border-radius: 0.25rem;
+        }
+      }
+    }
+
+
+  }
+}
