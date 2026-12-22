@@ -1,0 +1,29 @@
+<odoo>
+    <data>
+
+        <menuitem id="openerphk_system_setting_root"
+                  parent='base.menu_administration'
+                  name="System settings" sequence="23">
+            <!-- <menuitem name="Role Management" id="menu_openerphk_authority"
+                      sequence="10"
+                      action="openerphk_authority_action"
+                      groups="base.group_user"/> -->
+            <menuitem id="menu_openerphk_authority_role_menu"
+                      name="Role Menu Permissions"
+                      sequence="15"
+                      action="action_openerphk_authority_role_menu"
+                      groups="base.group_user"/>
+            <menuitem id="menu_openerphk_res_users_authority"
+                      name="User Roles"
+                      sequence="20"
+                      action="action_openerphk_res_users_authority_tree"
+                      groups="base.group_user"/>
+        </menuitem>
+
+
+        <!--        <menuitem id="openerphk_authority_menu_null_data"-->
+        <!--                  action="openerphk_authority.openerphk_authority_action_null_data"-->
+        <!--                  parent="openerphk_authority.openerphk_system_setting_root"/>-->
+
+    </data>
+</odoo>
